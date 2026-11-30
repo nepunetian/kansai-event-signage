@@ -3,7 +3,7 @@
     "list_links": 0,
     "sitemap_links": 0,
     "candidates": 0,
-    "parsed": 2,
+    "parsed": 1,
     "errors": 0,
     "notes": [
       "pattern0 diagnostics: {\"RACE\": 0, \"RALLY\": 0, \"GYMKHANA\": 0, \"開催場所\": 0, \"格式\": 4, \"2026年\": 0}",
@@ -13,8 +13,8 @@
       "PDF ジムカーナ: rows=0, kept=0",
       "PDF サーキットトライアル: rows=0, kept=0",
       "PDF ダートトライアル: rows=0, kept=0",
-      "PDF カート: rows=32, kept=1",
-      "PDF fallback total rows=194, parsed=2",
+      "PDF カート: rows=32, kept=0",
+      "PDF fallback total rows=194, parsed=1",
       "semantic parser v4 + PDF fallback / calendar: https://motorsports.jaf.or.jp/calendar?competitionDiscipline=all&heldDateFrom=202611&heldDateTo=all&feature=all"
     ]
   },
@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f764fe3fad0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x70b1fd070c80>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -87,10 +87,10 @@
     ]
   },
   "LUCUA大阪": {
-    "list_links": 13,
-    "sitemap_links": 66,
-    "candidates": 66,
-    "parsed": 81,
+    "list_links": 12,
+    "sitemap_links": 65,
+    "candidates": 65,
+    "parsed": 80,
     "errors": 0,
     "notes": [
       "sitemap https://www.lucua.jp/sitemap-index.xml: HTTPError"
@@ -101,7 +101,7 @@
     "sitemap_links": 180,
     "candidates": 180,
     "parsed": 0,
-    "errors": 16,
+    "errors": 17,
     "notes": []
   },
   "大丸梅田店": {
@@ -109,7 +109,7 @@
     "sitemap_links": 104,
     "candidates": 104,
     "parsed": 0,
-    "errors": 14,
+    "errors": 13,
     "notes": [
       "sitemap https://www.daimaru.co.jp/sitemap_index.xml: HTTPError",
       "sitemap https://www.daimaru.co.jp/sitemap-index.xml: HTTPError"
@@ -193,35 +193,35 @@
     ]
   },
   "セブンパーク天美": {
-    "list_links": 3,
+    "list_links": 2,
     "sitemap_links": 0,
-    "candidates": 3,
+    "candidates": 2,
     "parsed": 28,
     "errors": 0,
     "notes": [
-      "dedicated: 25",
-      "listing fallback: 25"
+      "dedicated: 26",
+      "listing fallback: 26"
     ]
   },
   "Feel KOBE": {
-    "list_links": 30,
+    "list_links": 31,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 129,
+    "parsed": 120,
     "errors": 0,
     "notes": [
-      "listing fallback: 34",
+      "listing fallback: 30",
       "sitemap https://www.feel-kobe.jp/sitemap-index.xml: HTTPError"
     ]
   },
   "京都観光Navi": {
-    "list_links": 30,
+    "list_links": 34,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 190,
+    "parsed": 199,
     "errors": 0,
     "notes": [
-      "listing fallback: 36"
+      "listing fallback: 46"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-11-29T11:16:28.498150+09:00"
+    "generated_at": "2026-11-30T11:53:35.718270+09:00"
   }
 }
