@@ -15,7 +15,7 @@
       "PDF ダートトライアル: rows=0, kept=0",
       "PDF カート: rows=32, kept=0",
       "PDF fallback total rows=194, parsed=1",
-      "semantic parser v4 + PDF fallback / calendar: https://motorsports.jaf.or.jp/calendar?competitionDiscipline=all&heldDateFrom=202611&heldDateTo=all&feature=all"
+      "semantic parser v4 + PDF fallback / calendar: https://motorsports.jaf.or.jp/calendar?competitionDiscipline=all&heldDateFrom=202612&heldDateTo=all&feature=all"
     ]
   },
   "大阪観光局": {
@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x70b1fd070c80>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x77df40893d70>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -87,9 +87,9 @@
     ]
   },
   "LUCUA大阪": {
-    "list_links": 12,
-    "sitemap_links": 65,
-    "candidates": 65,
+    "list_links": 10,
+    "sitemap_links": 64,
+    "candidates": 64,
     "parsed": 80,
     "errors": 0,
     "notes": [
@@ -101,14 +101,14 @@
     "sitemap_links": 180,
     "candidates": 180,
     "parsed": 0,
-    "errors": 17,
+    "errors": 18,
     "notes": []
   },
   "大丸梅田店": {
     "list_links": 0,
     "sitemap_links": 104,
     "candidates": 104,
-    "parsed": 0,
+    "parsed": 1,
     "errors": 13,
     "notes": [
       "sitemap https://www.daimaru.co.jp/sitemap_index.xml: HTTPError",
@@ -142,9 +142,10 @@
     "list_links": 6,
     "sitemap_links": 0,
     "candidates": 6,
-    "parsed": 0,
+    "parsed": 4,
     "errors": 0,
     "notes": [
+      "listing fallback: 4",
       "sitemap https://www.automesse.jp/sitemap_index.xml: HTTPError",
       "sitemap https://www.automesse.jp/sitemap-index.xml: HTTPError"
     ]
@@ -182,10 +183,10 @@
     "notes": []
   },
   "南海電鉄": {
-    "list_links": 55,
+    "list_links": 56,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 4,
+    "parsed": 2,
     "errors": 0,
     "notes": [
       "sitemap https://www.nankai.co.jp/sitemap_index.xml: HTTPError",
@@ -193,35 +194,35 @@
     ]
   },
   "セブンパーク天美": {
-    "list_links": 2,
+    "list_links": 4,
     "sitemap_links": 0,
-    "candidates": 2,
-    "parsed": 28,
+    "candidates": 4,
+    "parsed": 34,
     "errors": 0,
     "notes": [
-      "dedicated: 26",
-      "listing fallback: 26"
+      "dedicated: 30",
+      "listing fallback: 30"
     ]
   },
   "Feel KOBE": {
-    "list_links": 31,
+    "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 120,
+    "parsed": 122,
     "errors": 0,
     "notes": [
-      "listing fallback: 30",
+      "listing fallback: 34",
       "sitemap https://www.feel-kobe.jp/sitemap-index.xml: HTTPError"
     ]
   },
   "京都観光Navi": {
-    "list_links": 34,
+    "list_links": 33,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 199,
+    "parsed": 201,
     "errors": 0,
     "notes": [
-      "listing fallback: 46"
+      "listing fallback: 48"
     ]
   },
   "Peatix": {
@@ -234,6 +235,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-11-30T11:53:35.718270+09:00"
+    "generated_at": "2026-12-01T19:09:13.894970+09:00"
   }
 }
