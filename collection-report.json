@@ -18,16 +18,6 @@
       "semantic parser v4 + PDF fallback / calendar: https://motorsports.jaf.or.jp/calendar?competitionDiscipline=all&heldDateFrom=202612&heldDateTo=all&feature=all"
     ]
   },
-  "インテックス大阪専用": {
-    "list_links": 0,
-    "sitemap_links": 0,
-    "candidates": 0,
-    "parsed": 1,
-    "errors": 0,
-    "notes": [
-      "dedicated total: 1"
-    ]
-  },
   "大阪観光局": {
     "list_links": 0,
     "sitemap_links": 2,
@@ -43,21 +33,21 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7299112dcec0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7ca55f6a7050>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
     ]
   },
   "ATCトップ": {
-    "list_links": 12,
+    "list_links": 14,
     "sitemap_links": 0,
-    "candidates": 12,
-    "parsed": 33,
+    "candidates": 14,
+    "parsed": 39,
     "errors": 0,
     "notes": [
-      "dedicated: 11",
-      "listing fallback: 22"
+      "dedicated: 13",
+      "listing fallback: 26"
     ]
   },
   "ATC": {
@@ -84,23 +74,23 @@
     ]
   },
   "なんばパークス": {
-    "list_links": 9,
+    "list_links": 10,
     "sitemap_links": 0,
-    "candidates": 9,
-    "parsed": 18,
+    "candidates": 10,
+    "parsed": 20,
     "errors": 0,
     "notes": [
-      "listing fallback: 9",
+      "listing fallback: 10",
       "sitemap https://nambaparks.com/sitemap.xml: HTTPError",
       "sitemap https://nambaparks.com/sitemap_index.xml: HTTPError",
       "sitemap https://nambaparks.com/sitemap-index.xml: HTTPError"
     ]
   },
   "LUCUA大阪": {
-    "list_links": 12,
-    "sitemap_links": 66,
-    "candidates": 66,
-    "parsed": 77,
+    "list_links": 13,
+    "sitemap_links": 67,
+    "candidates": 67,
+    "parsed": 78,
     "errors": 0,
     "notes": [
       "sitemap https://www.lucua.jp/sitemap-index.xml: HTTPError"
@@ -187,7 +177,7 @@
     "list_links": 15,
     "sitemap_links": 0,
     "candidates": 15,
-    "parsed": 3,
+    "parsed": 5,
     "errors": 0,
     "notes": []
   },
@@ -217,7 +207,7 @@
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 122,
+    "parsed": 124,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -225,13 +215,13 @@
     ]
   },
   "京都観光Navi": {
-    "list_links": 34,
+    "list_links": 32,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 202,
+    "parsed": 199,
     "errors": 0,
     "notes": [
-      "listing fallback: 48"
+      "listing fallback: 44"
     ]
   },
   "Peatix": {
@@ -244,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-03T01:57:00.611236+09:00"
+    "generated_at": "2026-12-04T06:13:33.534356+09:00"
   }
 }
