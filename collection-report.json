@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x705c9ab157c0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7cd681ab6330>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -43,11 +43,11 @@
     "list_links": 16,
     "sitemap_links": 0,
     "candidates": 16,
-    "parsed": 46,
+    "parsed": 45,
     "errors": 0,
     "notes": [
-      "dedicated: 16",
-      "listing fallback: 31"
+      "dedicated: 15",
+      "listing fallback: 30"
     ]
   },
   "ATC": {
@@ -207,7 +207,7 @@
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 125,
+    "parsed": 124,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -218,7 +218,7 @@
     "list_links": 31,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 208,
+    "parsed": 206,
     "errors": 0,
     "notes": [
       "listing fallback: 44"
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-04T19:54:33.184386+09:00"
+    "generated_at": "2026-12-05T12:08:03.263253+09:00"
   }
 }
