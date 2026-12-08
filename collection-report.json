@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x770c36226ba0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f58be16f5f0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -87,7 +87,7 @@
     ]
   },
   "LUCUA大阪": {
-    "list_links": 10,
+    "list_links": 8,
     "sitemap_links": 65,
     "candidates": 65,
     "parsed": 76,
@@ -109,7 +109,7 @@
     "sitemap_links": 104,
     "candidates": 104,
     "parsed": 0,
-    "errors": 13,
+    "errors": 14,
     "notes": [
       "sitemap https://www.daimaru.co.jp/sitemap_index.xml: HTTPError",
       "sitemap https://www.daimaru.co.jp/sitemap-index.xml: HTTPError"
@@ -196,18 +196,18 @@
     "list_links": 4,
     "sitemap_links": 0,
     "candidates": 4,
-    "parsed": 36,
+    "parsed": 32,
     "errors": 0,
     "notes": [
-      "dedicated: 32",
-      "listing fallback: 32"
+      "dedicated: 28",
+      "listing fallback: 28"
     ]
   },
   "Feel KOBE": {
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 127,
+    "parsed": 128,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -218,10 +218,10 @@
     "list_links": 33,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 212,
+    "parsed": 207,
     "errors": 0,
     "notes": [
-      "listing fallback: 48"
+      "listing fallback: 42"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-07T11:42:32.263999+09:00"
+    "generated_at": "2026-12-08T16:18:53.711264+09:00"
   }
 }
