@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f58be16f5f0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7b6e6c879d90>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -61,13 +61,13 @@
     ]
   },
   "グランフロント大阪": {
-    "list_links": 10,
+    "list_links": 11,
     "sitemap_links": 0,
-    "candidates": 10,
-    "parsed": 20,
+    "candidates": 11,
+    "parsed": 22,
     "errors": 0,
     "notes": [
-      "listing fallback: 10",
+      "listing fallback: 11",
       "sitemap https://www.grandfront-osaka.jp/sitemap.xml: HTTPError",
       "sitemap https://www.grandfront-osaka.jp/sitemap_index.xml: HTTPError",
       "sitemap https://www.grandfront-osaka.jp/sitemap-index.xml: HTTPError"
@@ -77,8 +77,8 @@
     "list_links": 10,
     "sitemap_links": 0,
     "candidates": 10,
-    "parsed": 20,
-    "errors": 0,
+    "parsed": 19,
+    "errors": 1,
     "notes": [
       "listing fallback: 10",
       "sitemap https://nambaparks.com/sitemap.xml: HTTPError",
@@ -97,7 +97,7 @@
     ]
   },
   "阪急うめだ本店": {
-    "list_links": 25,
+    "list_links": 23,
     "sitemap_links": 180,
     "candidates": 180,
     "parsed": 0,
@@ -185,7 +185,7 @@
     "list_links": 57,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 2,
+    "parsed": 3,
     "errors": 0,
     "notes": [
       "sitemap https://www.nankai.co.jp/sitemap_index.xml: HTTPError",
@@ -196,18 +196,18 @@
     "list_links": 4,
     "sitemap_links": 0,
     "candidates": 4,
-    "parsed": 32,
+    "parsed": 33,
     "errors": 0,
     "notes": [
-      "dedicated: 28",
-      "listing fallback: 28"
+      "dedicated: 29",
+      "listing fallback: 29"
     ]
   },
   "Feel KOBE": {
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 128,
+    "parsed": 124,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -215,13 +215,13 @@
     ]
   },
   "京都観光Navi": {
-    "list_links": 33,
+    "list_links": 31,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 207,
+    "parsed": 206,
     "errors": 0,
     "notes": [
-      "listing fallback: 42"
+      "listing fallback: 40"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-08T16:18:53.711264+09:00"
+    "generated_at": "2026-12-09T14:51:39.352724+09:00"
   }
 }
