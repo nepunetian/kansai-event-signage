@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7b6e6c879d90>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x762754d5afc0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -77,8 +77,8 @@
     "list_links": 10,
     "sitemap_links": 0,
     "candidates": 10,
-    "parsed": 19,
-    "errors": 1,
+    "parsed": 20,
+    "errors": 0,
     "notes": [
       "listing fallback: 10",
       "sitemap https://nambaparks.com/sitemap.xml: HTTPError",
@@ -87,10 +87,10 @@
     ]
   },
   "LUCUA大阪": {
-    "list_links": 8,
-    "sitemap_links": 65,
-    "candidates": 65,
-    "parsed": 76,
+    "list_links": 10,
+    "sitemap_links": 67,
+    "candidates": 67,
+    "parsed": 78,
     "errors": 0,
     "notes": [
       "sitemap https://www.lucua.jp/sitemap-index.xml: HTTPError"
@@ -150,9 +150,9 @@
     ]
   },
   "JR西日本": {
-    "list_links": 30,
+    "list_links": 29,
     "sitemap_links": 0,
-    "candidates": 30,
+    "candidates": 29,
     "parsed": 0,
     "errors": 0,
     "notes": [
@@ -207,7 +207,7 @@
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 124,
+    "parsed": 129,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-09T14:51:39.352724+09:00"
+    "generated_at": "2026-12-10T18:43:32.787094+09:00"
   }
 }
