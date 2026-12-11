@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x762754d5afc0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x71fe854202f0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -43,11 +43,11 @@
     "list_links": 14,
     "sitemap_links": 0,
     "candidates": 14,
-    "parsed": 36,
+    "parsed": 37,
     "errors": 0,
     "notes": [
-      "dedicated: 12",
-      "listing fallback: 24"
+      "dedicated: 13",
+      "listing fallback: 25"
     ]
   },
   "ATC": {
@@ -109,7 +109,7 @@
     "sitemap_links": 104,
     "candidates": 104,
     "parsed": 0,
-    "errors": 14,
+    "errors": 15,
     "notes": [
       "sitemap https://www.daimaru.co.jp/sitemap_index.xml: HTTPError",
       "sitemap https://www.daimaru.co.jp/sitemap-index.xml: HTTPError"
@@ -185,7 +185,7 @@
     "list_links": 57,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 3,
+    "parsed": 2,
     "errors": 0,
     "notes": [
       "sitemap https://www.nankai.co.jp/sitemap_index.xml: HTTPError",
@@ -193,10 +193,10 @@
     ]
   },
   "セブンパーク天美": {
-    "list_links": 4,
+    "list_links": 3,
     "sitemap_links": 0,
-    "candidates": 4,
-    "parsed": 33,
+    "candidates": 3,
+    "parsed": 32,
     "errors": 0,
     "notes": [
       "dedicated: 29",
@@ -207,7 +207,7 @@
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 129,
+    "parsed": 125,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -215,13 +215,13 @@
     ]
   },
   "京都観光Navi": {
-    "list_links": 31,
+    "list_links": 32,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 206,
-    "errors": 0,
+    "parsed": 211,
+    "errors": 1,
     "notes": [
-      "listing fallback: 40"
+      "listing fallback: 44"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-10T18:43:32.787094+09:00"
+    "generated_at": "2026-12-11T20:08:38.459998+09:00"
   }
 }
