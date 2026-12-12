@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x71fe854202f0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7b37de20f680>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -43,11 +43,11 @@
     "list_links": 14,
     "sitemap_links": 0,
     "candidates": 14,
-    "parsed": 37,
+    "parsed": 36,
     "errors": 0,
     "notes": [
-      "dedicated: 13",
-      "listing fallback: 25"
+      "dedicated: 12",
+      "listing fallback: 24"
     ]
   },
   "ATC": {
@@ -87,10 +87,10 @@
     ]
   },
   "LUCUA大阪": {
-    "list_links": 10,
+    "list_links": 11,
     "sitemap_links": 67,
     "candidates": 67,
-    "parsed": 78,
+    "parsed": 81,
     "errors": 0,
     "notes": [
       "sitemap https://www.lucua.jp/sitemap-index.xml: HTTPError"
@@ -196,18 +196,18 @@
     "list_links": 3,
     "sitemap_links": 0,
     "candidates": 3,
-    "parsed": 32,
+    "parsed": 30,
     "errors": 0,
     "notes": [
-      "dedicated: 29",
-      "listing fallback: 29"
+      "dedicated: 27",
+      "listing fallback: 27"
     ]
   },
   "Feel KOBE": {
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 125,
+    "parsed": 128,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -218,10 +218,10 @@
     "list_links": 32,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 211,
-    "errors": 1,
+    "parsed": 213,
+    "errors": 0,
     "notes": [
-      "listing fallback: 44"
+      "listing fallback: 46"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-11T20:08:38.459998+09:00"
+    "generated_at": "2026-12-12T20:17:18.717826+09:00"
   }
 }
