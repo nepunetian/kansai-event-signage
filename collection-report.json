@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7b37de20f680>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7bc81d4ceae0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -196,18 +196,18 @@
     "list_links": 3,
     "sitemap_links": 0,
     "candidates": 3,
-    "parsed": 30,
+    "parsed": 25,
     "errors": 0,
     "notes": [
-      "dedicated: 27",
-      "listing fallback: 27"
+      "dedicated: 22",
+      "listing fallback: 22"
     ]
   },
   "Feel KOBE": {
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 128,
+    "parsed": 126,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -215,13 +215,13 @@
     ]
   },
   "京都観光Navi": {
-    "list_links": 32,
+    "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 213,
+    "parsed": 210,
     "errors": 0,
     "notes": [
-      "listing fallback: 46"
+      "listing fallback: 44"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-12T20:17:18.717826+09:00"
+    "generated_at": "2026-12-13T18:18:54.377186+09:00"
   }
 }
