@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x78d5c6798f50>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x76e5573a4cb0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -43,11 +43,11 @@
     "list_links": 9,
     "sitemap_links": 0,
     "candidates": 9,
-    "parsed": 22,
+    "parsed": 21,
     "errors": 0,
     "notes": [
-      "dedicated: 8",
-      "listing fallback: 15"
+      "dedicated: 7",
+      "listing fallback: 14"
     ]
   },
   "ATC": {
@@ -150,9 +150,9 @@
     ]
   },
   "JR西日本": {
-    "list_links": 29,
+    "list_links": 28,
     "sitemap_links": 0,
-    "candidates": 29,
+    "candidates": 28,
     "parsed": 0,
     "errors": 0,
     "notes": [
@@ -182,7 +182,7 @@
     "notes": []
   },
   "南海電鉄": {
-    "list_links": 57,
+    "list_links": 56,
     "sitemap_links": 180,
     "candidates": 180,
     "parsed": 1,
@@ -218,10 +218,10 @@
     "list_links": 32,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 205,
+    "parsed": 206,
     "errors": 0,
     "notes": [
-      "listing fallback: 38"
+      "listing fallback: 40"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-16T00:36:24.090921+09:00"
+    "generated_at": "2026-12-16T18:42:56.907104+09:00"
   }
 }
