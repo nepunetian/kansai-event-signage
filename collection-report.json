@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7d2b47de8bc0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7faa8e4f5d60>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -196,11 +196,11 @@
     "list_links": 3,
     "sitemap_links": 0,
     "candidates": 3,
-    "parsed": 31,
+    "parsed": 29,
     "errors": 0,
     "notes": [
-      "dedicated: 28",
-      "listing fallback: 28"
+      "dedicated: 26",
+      "listing fallback: 26"
     ]
   },
   "Feel KOBE": {
@@ -218,10 +218,10 @@
     "list_links": 31,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 202,
+    "parsed": 205,
     "errors": 0,
     "notes": [
-      "listing fallback: 36"
+      "listing fallback: 38"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-17T11:00:25.459076+09:00"
+    "generated_at": "2026-12-18T09:41:08.590088+09:00"
   }
 }
