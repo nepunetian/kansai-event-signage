@@ -1,5 +1,28 @@
 [
   {
+    "title": "きょうとでんとうこうげいたいけんかい 第34回京都伝統工芸体験会【WAKASA&CO.】",
+    "start_date": "2026-03-01",
+    "end_date": "2026-12-29",
+    "area": "京都",
+    "venue": "WAKASA&CO. KYOTO　京都四条店2階　わかさの舞台",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/7cf3f45655c4eab99f.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16075",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16075-1.jpg"
+  },
+  {
     "title": "ãã«ã¯ã¢å¤§éªã§ãå©ç¨ããã ãã¾ããå¤§éªå¸ãã¬ãã¢ã ä»ååå¸2026",
     "start_date": "2026-06-26",
     "end_date": "2027-01-15",
@@ -21,56 +44,59 @@
     "original_image_url": "https://www.lucua.jp/assets/thumbnails/thumb-1200xauto-3524-file.jpg"
   },
   {
-    "title": "「一願成就祈願スタンプラリー」～願いはひとつ。巡り、運び、祈りで結ぶ～",
+    "title": "自分だけの干支飾り『未』を彫ってみよう",
     "start_date": "2026-07-10",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "京都",
-    "category": "car",
-    "score": 99,
-    "tags": [
-      "クルマ",
-      "モータースポーツ",
-      "京都"
-    ],
-    "description": "まち歩き／ツアー／体験 2026年7月10日(金)～12月20日(日) 「一願成就祈願スタンプラリー」～願いはひとつ。巡り、運び、祈りで結ぶ～ #親子で楽しむ #散歩",
-    "image_url": "images/9ddb13e39dfaba8603.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=14847",
-    "categories": [
-      "car"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/14847-1.jpg"
-  },
-  {
-    "title": "まち歩き／ツアー／体験イベント一覧",
-    "start_date": "2026-07-10",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "京都",
+    "end_date": "2026-12-31",
+    "area": "大阪",
+    "venue": "霊明神社（京都市東山区清閑寺霊山町25）",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
+      "大阪",
       "京都",
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/be539c065e02fff03b.jpg",
+    "image_url": "images/cbf47a83304b74ae8f.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/search.php?category_id=3",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16189",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_event.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16189-1.jpg"
   },
   {
-    "title": "がいどとあるくふゆのたび～てつがくのみちととくべつこうかい　こううんじ・れいかんじ～ ガイドと歩く冬の旅～哲学の道と特別公開 光雲寺・霊鑑寺～",
+    "title": "歴彩館こどもカレッジ伝統工芸講座 「あなたもキモノデザイナー」【京都府立京都学・歴彩館】",
     "start_date": "2026-07-10",
     "end_date": "2026-12-31",
     "area": "京都",
-    "venue": "【集合場所】京都市営地下鉄「蹴上」駅　改札口横",
+    "venue": "京都府立京都学・歴彩館 1階 小ホール",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "ホール",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/9d43470aed1ff407db.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16098",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16098-1.jpg"
+  },
+  {
+    "title": "「絶滅危惧茶」を味わい、自分の手でハンドクリームを仕立てる。シェフドボーテ京都、五感を研ぎ澄ます特別ワークショップを開催【CHEF de BEAUTÉ kyoto（シェフドボーテ京都）】",
+    "start_date": "2026-07-10",
+    "end_date": "2026-12-31",
+    "area": "京都",
+    "venue": "CHEF de BEAUTÉ kyoto（シェフドボーテ京都）",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -80,44 +106,20 @@
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/db14c52a20a3a1371e.jpg",
+    "image_url": "images/a5568c920f9e5c51a8.png",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16043",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16069",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16043-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16069-1.png"
   },
   {
-    "title": "企画展 おなじみ？中華料理の漢字学【漢字ミュージアム】",
-    "start_date": "2026-07-28",
-    "end_date": "2026-12-20",
+    "title": "【親子限定企画】祇園さゝ木が餅をつく！≪建仁寺塔頭・西来院≫",
+    "start_date": "2026-07-10",
+    "end_date": "2026-12-31",
     "area": "京都",
-    "venue": "漢字ミュージアム",
-    "category": "exhibition",
-    "score": 99,
-    "tags": [
-      "展示",
-      "特別展",
-      "フェス",
-      "京都",
-      "博物館"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/c647d0a0c7a163793a.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15016",
-    "categories": [
-      "exhibition"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15016-1.png"
-  },
-  {
-    "title": "＜終了しました＞ the ONEMAN show “ヤンス”【CLUB METRO】",
-    "start_date": "2026-07-28",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "CLUB METRO",
+    "venue": "京都祇園 西来院",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -125,16 +127,16 @@
       "フェス",
       "京都",
       "寺社",
-      "CLUB METRO"
+      "京都祇園 西来院"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/57c0acc797e7e3470f.jpg",
+    "image_url": "images/109fdfcfc68d3e30fe.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15972",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16078",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15972-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16078-1.jpg"
   },
   {
     "title": "おさるのジョージ×阪急電車 コラボレーション 特設ホームページ | ラッピング列車「おさるのジョージ号」",
@@ -163,11 +165,11 @@
     "original_image_url": "https://www.hankyu.co.jp/area_info/osarunogeorge-hankyu2026/img/ogp.png"
   },
   {
-    "title": "hommy【CLUB METRO】",
+    "title": "「MIKIO’S 60’s 88-KEYS OF LIFE」初日【磔磔】",
     "start_date": "2026-07-31",
     "end_date": "2027-07-26",
     "area": "京都",
-    "venue": "CLUB METRO",
+    "venue": "磔磔",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -175,16 +177,16 @@
       "フェス",
       "京都",
       "寺社",
-      "CLUB METRO"
+      "磔磔"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/7d0523693c913cb8e9.jpg",
+    "image_url": "images/ecd7a6cbd200107c66.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16047",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16063",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16047-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16063-1.jpg"
   },
   {
     "title": "「リアル謎解きゲーム×阪神高速おでかけパス 謎めきロード2026」阪神高速沿線各所 2026年8月22日（土） ~2027年3月21日（日） 阪神高速沿線で実際に神戸や大阪を巡って謎を解く体験型のゲームイベント「リアル謎",
@@ -211,35 +213,33 @@
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/94359dbe-72dc-4939-bbf9-1d72faa8201a-725x1024.jpg"
   },
   {
-    "title": "「京阪電車×響け！ユーフォニアム2026 秋」コラボカフェ",
+    "title": "樂歴代　特別展  菊花繚乱【樂美術館】",
     "start_date": "2026-09-01",
-    "end_date": "2026-12-20",
-    "area": "大阪",
-    "venue": "ホテル京阪 京橋 グランデ",
-    "category": "rail",
+    "end_date": "2026-12-24",
+    "area": "京都",
+    "venue": "公益財団法人 樂美術館",
+    "category": "exhibition",
     "score": 99,
     "tags": [
-      "鉄道",
-      "アニメ・ゲーム",
-      "食・グルメ",
-      "大阪",
-      "カフェ"
+      "展示",
+      "美術",
+      "特別展",
+      "フェス",
+      "京都"
     ],
-    "description": "アニメ「響け！ユーフォニアム」と京阪電車のコラボ企画「京阪電車×響け！ユーフォニアム2026」と連動したカフェ。作中で演奏された楽曲が流れる店内で、作品に登場するキャラクターや楽曲をイメージしたメニューとドリンクを楽しむことができる。またレストラン入口ではキャラクターの等身大パネ",
-    "image_url": "images/a0205f2231d1d227aa.jpg",
-    "source": "ウォーカープラス",
-    "source_url": "https://www.walkerplus.com/event/ar0727e612276/",
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/48c50faf6e427de3dd.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=14750",
     "categories": [
-      "rail",
-      "anime",
-      "food"
+      "exhibition"
     ],
-    "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/76/l/612276.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/14750-1.jpg"
   },
   {
     "title": "京都文博 噺の会 Vol.35  三遊亭わん丈 独演会【京都文化博物館】",
-    "start_date": "2026-09-01",
-    "end_date": "2027-02-25",
+    "start_date": "2026-09-15",
+    "end_date": "2027-02-01",
     "area": "京都",
     "venue": "京都文化博物館 6階和室",
     "category": "exhibition",
@@ -252,179 +252,13 @@
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/efd43796d77915f7b3.jpg",
+    "image_url": "images/62d9e1f470dc082ab2.jpg",
     "source": "京都観光Navi",
     "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16190",
     "categories": [
       "exhibition"
     ],
     "original_image_url": "https://ja.kyoto.travel/resource/event/16190-1.jpg"
-  },
-  {
-    "title": "CHiLi GiRL \"LOVE SPiCE CLUB\"【Live Spot RAG】",
-    "start_date": "2026-09-01",
-    "end_date": "2026-12-24",
-    "area": "京都",
-    "venue": "Live Spot RAG(ライブスポットラグ)",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/7b16e9d443ce457472.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16067",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16067-1.jpg"
-  },
-  {
-    "title": "＜終了しました＞ BASEMENT【CLUB METRO】",
-    "start_date": "2026-09-01",
-    "end_date": "2027-02-25",
-    "area": "京都",
-    "venue": "CLUB METRO",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "CLUB METRO"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/0950876718de53a4c5.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15963",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15963-1.jpg"
-  },
-  {
-    "title": "ブロンズギャラリー 中国青銅器の時代 特集展示「金文の世界」【泉屋博古館】",
-    "start_date": "2026-09-05",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "京都",
-    "category": "car",
-    "score": 99,
-    "tags": [
-      "クルマ",
-      "モータースポーツ",
-      "京都",
-      "ホール"
-    ],
-    "description": "アート／音楽／劇場 2026年9月5日（土）～ 12月20日（日） ブロンズギャラリー 中国青銅器の時代 特集展示「金文の世界」【泉屋博古館】 #雨の日も楽しめる #アート #哲学の道・岡崎",
-    "image_url": "images/52d019bdb6b92a2ffc.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=14751",
-    "categories": [
-      "car"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/14751-1.jpg"
-  },
-  {
-    "title": "秋田慎治with杉山千絵 JazzLive【祇園JTN】",
-    "start_date": "2026-09-05",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "祇園JTN",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "祇園JTN"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/89e5a006907d01cae8.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16192",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16192-1.jpg"
-  },
-  {
-    "title": "クリスマスチャリティコンサートVol.17 聖夜の響き～メサイアとミュージカル～【京都市立京都堀川音楽高等学校　音楽ホール】",
-    "start_date": "2026-09-05",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "京都市立京都堀川音楽高等学校　音楽ホール",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "ホール",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/a37338247ac00ee961.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16030",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16030-1.png"
-  },
-  {
-    "title": "＜終了しました＞ COSMIC LUST【CLUB METRO】",
-    "start_date": "2026-09-05",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "CLUB METRO",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "CLUB METRO"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/cad1fee71c5612e53f.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15985",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15985-1.png"
-  },
-  {
-    "title": "幽体コミュニケーションズ 東名京ツアー『忘れざかりの人たち』京都編【UrBANGUILD】",
-    "start_date": "2026-09-15",
-    "end_date": "2027-02-01",
-    "area": "京都",
-    "venue": "UrBANGUILD",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "UrBANGUILD"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/48c85b2b8c2546e6fa.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16011",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16011-1.png"
   },
   {
     "title": "「灘の酒蔵謎解き探訪2026」 2026年9月17日（木） ~2027年2月28日（日） 「灘の酒蔵謎解き探訪」は、日本酒・食文化・街並みなど、灘の魅力を楽しみながら巡る体験型イベントです。 参加者は旅人探偵「たぬき探偵",
@@ -449,83 +283,34 @@
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/nada-shuzo-nazotoki-tanbou2026-01-724x1024.jpg"
   },
   {
-    "title": "劇団四季ミュージカル『オペラ座の怪人』【京都劇場】",
+    "title": "CHiLi GiRL \"LOVE SPiCE CLUB\"【Live Spot RAG】",
     "start_date": "2026-09-17",
     "end_date": "2027-03-07",
     "area": "京都",
-    "venue": "京都劇場",
+    "venue": "Live Spot RAG(ライブスポットラグ)",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "京都",
-      "ホール",
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/f5755dd1c7948b23a2.jpg",
+    "image_url": "images/2496af407084d37660.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16085",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16067",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16085-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16067-1.jpg"
   },
   {
-    "title": "特別展  生誕140年記念 染織家 山鹿清華─宙翔ぶイマジネーション【京都市京セラ美術館】",
-    "start_date": "2026-09-19",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "京都市京セラ美術館 本館 南回廊1階",
-    "category": "exhibition",
-    "score": 99,
-    "tags": [
-      "展示",
-      "美術",
-      "特別展",
-      "フェス",
-      "京都"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/e93ed1bef90ca8e90f.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=14426",
-    "categories": [
-      "exhibition"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/14426-1.jpg"
-  },
-  {
-    "title": "アート／音楽／劇場イベント一覧",
-    "start_date": "2026-09-19",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "京都",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "ホール",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/ea925385d91e69acc0.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/search.php?category_id=2",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_event.jpg"
-  },
-  {
-    "title": "第37回　洛中らくご会【本妙寺】",
+    "title": "藤木大地クリスマスコンサート in 京都【宮川町歌舞練場 三ツ輪座】",
     "start_date": "2026-09-19",
     "end_date": "2027-01-17",
     "area": "京都",
-    "venue": "本妙寺",
+    "venue": "宮川町歌舞練場三ツ輪座",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -533,64 +318,62 @@
       "フェス",
       "京都",
       "寺社",
-      "本妙寺"
+      "宮川町歌舞練場三ツ輪座"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/5f2b53bb21965cc17f.png",
+    "image_url": "images/61cc69d475dd73c810.png",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16203",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16083",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16203-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16083-1.png"
   },
   {
-    "title": "磔磔・新年餅つき大会2027【磔磔】",
+    "title": "2027 3/12 矢野嘉子Gion Piano Trio at 【祗園Baja Bluet】",
     "start_date": "2026-09-19",
     "end_date": "2027-01-17",
     "area": "京都",
-    "venue": "磔磔",
+    "venue": "祗園Baja Bluet バハブラット",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "京都",
-      "寺社",
-      "磔磔"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/31f92aa3aac7e40c00.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16061",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16061-1.png"
-  },
-  {
-    "title": "同立ブラスソロイスツ 第10回記念演奏会【京都コンサートホール アンサンブルホールムラタ】",
-    "start_date": "2026-09-19",
-    "end_date": "2027-01-17",
-    "area": "京都",
-    "venue": "京都コンサートホール アンサンブルホールムラタ",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "ホール",
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/73075b91828667f2ed.png",
+    "image_url": "images/042a403ee386ff9d59.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16054",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16167",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16054-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16167-1.jpg"
+  },
+  {
+    "title": "遠藤真理子 Smooth Quartet【Live Spot RAG】",
+    "start_date": "2026-09-19",
+    "end_date": "2027-01-17",
+    "area": "京都",
+    "venue": "Live Spot RAG(ライブスポットラグ)",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/37e4bb777069380943.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16066",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16066-1.jpg"
   },
   {
     "title": "本ズワイ蟹・マルズワイガニ食べ比べ＆ローストビーフ食べ放題",
@@ -616,11 +399,35 @@
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/15/l/561315_1.jpg"
   },
   {
-    "title": "泉涌寺の朝参りで、寛永行幸の時代へタイムスリップ。朝粥付きで身も心もととのえる",
+    "title": "【無鄰菴】季節の限定茶菓子席～二十四節気にあわせて～「小寒」",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-28",
+    "area": "京都",
+    "venue": "無鄰菴",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "無鄰菴"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/1ed33dfbcb4de3bd7e.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16105",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16105-1.jpg"
+  },
+  {
+    "title": "クリスマスの夕暮れと夜景に響くピアノコンサート【ニデック京都タワー】",
     "start_date": "2026-10-01",
     "end_date": "2026-12-25",
     "area": "京都",
-    "venue": "総本山 御寺 泉涌寺",
+    "venue": "ニデック京都タワー展望室5階",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -628,47 +435,23 @@
       "フェス",
       "京都",
       "寺社",
-      "総本山 御寺 泉涌寺"
+      "ニデック京都タワー展望室5階"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/24bf6289e915569888.jpg",
+    "image_url": "images/a600ea47a008e3717f.png",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16202",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16119",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16202-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16119-1.png"
   },
   {
-    "title": "同志社大学邦楽部フェアウェルコンサート【同志社大学寒梅館ハーディーホール】",
-    "start_date": "2026-10-03",
-    "end_date": "2027-02-28",
+    "title": "京都祇園・歴史と開運スポット散策ツアー【京都市東山・祇園エリア】",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-28",
     "area": "京都",
-    "venue": "同志社大学寒梅館ハーディーホール",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "ホール",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/7279cebbca2d06db62.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16168",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16168-1.jpg"
-  },
-  {
-    "title": "藤木大地クリスマスコンサート in 京都【宮川町歌舞練場 三ツ輪座】",
-    "start_date": "2026-10-03",
-    "end_date": "2027-02-28",
-    "area": "京都",
-    "venue": "宮川町歌舞練場三ツ輪座",
+    "venue": "京都市東山・祇園エリア",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -676,46 +459,47 @@
       "フェス",
       "京都",
       "寺社",
-      "宮川町歌舞練場三ツ輪座"
+      "京都市東山・祇園エリア"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/6ea56ab026c491fc2a.png",
+    "image_url": "images/13bc8a87e1449c2148.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16083",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16093",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16083-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16093-1.jpg"
   },
   {
-    "title": "the place of north クリスマスイベント2026　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　【京都ノーザンチャーチ北山教会・北山ル・アンジェ教会】",
-    "start_date": "2026-10-09",
-    "end_date": "2027-03-31",
+    "title": "年末恒例・磔磔2デイズ！【磔磔】",
+    "start_date": "2026-10-05",
+    "end_date": "2026-12-25",
     "area": "京都",
-    "venue": "京都ノーザンチャーチ北山教会・北山ル・アンジェ教会",
+    "venue": "磔磔",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "京都",
-      "寺社"
+      "寺社",
+      "磔磔"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/af0753a7c415373fd6.jpg",
+    "image_url": "images/d305437ecbcb3a4877.png",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=11195",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15672",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/11195-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15672-1.png"
   },
   {
-    "title": "＜終了しました＞ 蜂蜜酒（ミード）カクテルとチーズを楽しむペアリングイベント【京都蜂蜜酒醸造所】",
-    "start_date": "2026-10-09",
-    "end_date": "2027-03-31",
+    "title": "＜終了しました＞ Creators World session 8 【WORLD KYOTO】",
+    "start_date": "2026-10-05",
+    "end_date": "2026-12-25",
     "area": "京都",
-    "venue": "京都蜂蜜酒醸造所（京都市中京区室町通丸太町下ル道場町18）",
+    "venue": "WORLD KYOTO 1階奥「FUJIYAMA」",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -725,37 +509,132 @@
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/ff7fd092f22cc03deb.jpg",
+    "image_url": "images/6480fae0154e09ed28.png",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16076",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15990",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16076-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15990-1.png"
   },
   {
-    "title": "＜終了しました＞ 京の逸品物語展示会 in 玄想庵",
-    "start_date": "2026-10-09",
-    "end_date": "2027-03-31",
+    "title": "＜終了しました＞ BONG BROS RECORDS PRESENTS BORN FREE 15th ANNIVERSARY【CLUB METRO】",
+    "start_date": "2026-10-05",
+    "end_date": "2026-12-25",
     "area": "京都",
-    "venue": "玄想庵",
-    "category": "exhibition",
+    "venue": "CLUB METRO",
+    "category": "tourism",
     "score": 99,
     "tags": [
-      "展示",
+      "イベント",
       "フェス",
       "京都",
       "寺社",
-      "玄想庵"
+      "CLUB METRO"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/a7f50777f1406dd952.png",
+    "image_url": "images/b0b002e2d975ec0b0c.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16013",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15975",
     "categories": [
-      "exhibition"
+      "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16013-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15975-1.jpg"
+  },
+  {
+    "title": "京都駅ビルにサンタがやってきた！【京都駅ビル】",
+    "start_date": "2026-10-09",
+    "end_date": "2027-03-31",
+    "area": "京都",
+    "venue": "京都駅ビル各所",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "駅",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/b86b4fe8ef54f3e416.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16057",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16057-1.jpg"
+  },
+  {
+    "title": "ハイアット リージェンシー 京都 グランドフィナーレ感謝祭 2027",
+    "start_date": "2026-10-09",
+    "end_date": "2027-03-31",
+    "area": "京都",
+    "venue": "会場：ハイアット リージェンシー 京都「ザ・ボールルーム」",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/7a87836b93bd5a62a3.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16147",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16147-1.png"
+  },
+  {
+    "title": "＜終了しました＞ 第1回 四条河原町マルシェ～ものづくりArch～【京都河原町ガーデン】",
+    "start_date": "2026-10-09",
+    "end_date": "2027-03-31",
+    "area": "京都",
+    "venue": "京都河原町ガーデン 1階イベントスペース",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "マルシェ",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/3ecb0da465f158d52c.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16084",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16084-1.jpg"
+  },
+  {
+    "title": "＜終了しました＞ 東福茶宴【東福寺　本坊庭園】",
+    "start_date": "2026-10-09",
+    "end_date": "2027-03-31",
+    "area": "京都",
+    "venue": "東福寺　本坊庭園（方丈）",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "東福寺 本坊庭園（方丈）"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/5a8da2a5a52eb5ea94.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15968",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15968-1.png"
   },
   {
     "title": "ENLIGHTENMENT JAPAN(エンライトメント ジャパン)",
@@ -783,28 +662,28 @@
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/01/l/612701.jpg"
   },
   {
-    "title": "〈開館60周年記念〉特別企画展Ⅱ モデルになったミューズたち Muses – The Models Who Inspired Insho’s Art【京都府立堂本印象美術館】",
-    "start_date": "2026-10-15",
-    "end_date": "2026-12-20",
+    "title": "劇団四季ミュージカル『オペラ座の怪人』【京都劇場】",
+    "start_date": "2026-10-17",
+    "end_date": "2027-06-20",
     "area": "京都",
-    "venue": "｜美術館庭園及びエントランス【入場無料】",
-    "category": "exhibition",
+    "venue": "京都劇場",
+    "category": "tourism",
     "score": 99,
     "tags": [
-      "展示",
-      "美術",
-      "特別展",
+      "イベント",
       "フェス",
-      "京都"
+      "京都",
+      "ホール",
+      "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/47ac355322948b5b24.jpg",
+    "image_url": "images/cf5a43140d3e4270c8.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15405",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16085",
     "categories": [
-      "exhibition"
+      "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15405-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16085-1.jpg"
   },
   {
     "title": "『エヴァンゲリオン』30周年記念展「ALL OF EVANGELION」(大阪)",
@@ -829,6 +708,196 @@
       "exhibition"
     ],
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/18/l/610718_1.jpg"
+  },
+  {
+    "title": "企画展「今年の漢字展」【漢字ミュージアム】",
+    "start_date": "2026-10-20",
+    "end_date": "2027-02-14",
+    "area": "京都",
+    "venue": "漢字ミュージアム２階　企画展示室",
+    "category": "exhibition",
+    "score": 99,
+    "tags": [
+      "展示",
+      "特別展",
+      "フェス",
+      "京都",
+      "博物館"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/924cfb974a8ac1f6a6.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=3799",
+    "categories": [
+      "exhibition"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/3799-1.jpg"
+  },
+  {
+    "title": "HYPER GAL × SPEEDER-X【CLUB METRO】",
+    "start_date": "2026-10-20",
+    "end_date": "2027-02-14",
+    "area": "京都",
+    "venue": "CLUB METRO",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "CLUB METRO"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/ee93365f4a5389bb8b.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15986",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15986-1.jpg"
+  },
+  {
+    "title": "秋の京都にぴったりの栗を味わうアフターヌーンティー&パフェ【シックスセンシズ 京都　シーズナルダイニング「Sekki（節気）】",
+    "start_date": "2026-10-23",
+    "end_date": "2026-12-21",
+    "area": "京都",
+    "venue": "シックスセンシズ 京都　シーズナルダイニング「Sekki（節気）」",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/72841949e6992ce1a0.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15896",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15896-1.jpg"
+  },
+  {
+    "title": "秋の朝食プラン2026　～3階望楼見学付き～【旧三井家下鴨別邸】",
+    "start_date": "2026-10-23",
+    "end_date": "2026-12-21",
+    "area": "京都",
+    "venue": "旧三井家下鴨別邸　主屋2階",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "旧三井家下鴨別邸 主屋2階"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/be20fe9d37dc217aec.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15171",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15171-1.jpg"
+  },
+  {
+    "title": "ほくおうふぃーかいべんと ＜終了しました＞ 北欧フィーカイベント【WAKASA&CO. KYOTO京都四条店】",
+    "start_date": "2026-10-23",
+    "end_date": "2026-12-21",
+    "area": "京都",
+    "venue": "WAKASA & CO.STYLE 店内",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/d1e5ee14378fbd440f.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16180",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16180-1.jpg"
+  },
+  {
+    "title": "期間限定ランチプラン2026　～京の精進料理「泉仙」の仕出しと3階望楼見学～　【旧三井家下鴨別邸】",
+    "start_date": "2026-10-23",
+    "end_date": "2026-12-21",
+    "area": "京都",
+    "venue": "旧三井家下鴨別邸",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "旧三井家下鴨別邸"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/3417052797e2e27e4d.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16154",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16154-1.jpg"
+  },
+  {
+    "title": "大徳寺塔頭・通常非公開の「孤篷庵」へ  小堀遠州が極めた美の世界を訪ねて",
+    "start_date": "2026-10-24",
+    "end_date": "2026-12-29",
+    "area": "京都",
+    "venue": "集合：大徳寺 総門前（大徳寺通側）",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "集合：大徳寺 総門前（大徳寺通側）"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/a08773836f028b8426.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16071",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16071-1.jpg"
+  },
+  {
+    "title": "＜終了しました＞ BASEMENT【CLUB METRO】",
+    "start_date": "2026-10-24",
+    "end_date": "2027-01-17",
+    "area": "京都",
+    "venue": "CLUB METRO",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "CLUB METRO"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/d8987851dc5130c071.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15963",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15963-1.jpg"
   },
   {
     "title": "細田守の原点/展(大阪)",
@@ -856,76 +925,46 @@
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/42/l/608142.jpg"
   },
   {
-    "title": "特別展　没後100年記念 住友春翠 －仕合せの住友近代美術コレクション【泉屋博古館】",
-    "start_date": "2026-10-31",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "泉屋博古館",
-    "category": "exhibition",
+    "title": "【CHRISTMAS AFTERNOON TEA】クリスマスを彩るアフタヌーンティー | イベント | グランフロント大阪",
+    "start_date": "2026-11-01",
+    "end_date": "2026-12-30",
+    "area": "大阪",
+    "venue": "開催場所 THE COSMOPOLITAN GRILL｜BAR｜TERRACE / 南館 9F",
+    "category": "food",
     "score": 99,
     "tags": [
-      "展示",
-      "特別展",
-      "フェス",
-      "京都",
-      "寺社"
+      "食・グルメ",
+      "大阪",
+      "商業施設"
     ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/c87f709faaad3643d9.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15146",
+    "description": "グランフロント大阪の公式サイト。グランフロント大阪のワクワクするイベント情報を是非チェックしてください。",
+    "image_url": "",
+    "source": "グランフロント大阪",
+    "source_url": "https://www.grandfront-osaka.jp/event/5813/",
     "categories": [
-      "exhibition"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15146-1.jpg"
+      "food"
+    ]
   },
   {
-    "title": "「MIKIO’S 60’s 88-KEYS OF LIFE」初日【磔磔】",
-    "start_date": "2026-10-31",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "磔磔",
+    "title": "◎カスタムブレスレット | イベント | グランフロント大阪",
+    "start_date": "2026-11-01",
+    "end_date": "2026-12-30",
+    "area": "大阪",
+    "venue": "開催場所 PARTS CLUB / 南館 6F",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "磔磔"
+      "大阪",
+      "商業施設"
     ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/1d05c3773729364e5d.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16063",
+    "description": "グランフロント大阪の公式サイト。グランフロント大阪のワクワクするイベント情報を是非チェックしてください。",
+    "image_url": "",
+    "source": "グランフロント大阪",
+    "source_url": "https://www.grandfront-osaka.jp/event/5826/",
     "categories": [
       "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16063-1.jpg"
-  },
-  {
-    "title": "HYPER GAL × SPEEDER-X【CLUB METRO】",
-    "start_date": "2026-10-31",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "CLUB METRO",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "CLUB METRO"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/f7055efd6b8dba2d02.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15986",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15986-1.jpg"
+    ]
   },
   {
     "title": "中之島ウエスト・冬ものがたり2026",
@@ -947,53 +986,6 @@
       "tourism"
     ],
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/40/l/20240_7.jpg"
-  },
-  {
-    "title": "カイ・フランク展 時代を超えるフィンランド・デザイン【美術館「えき」KYOTO】",
-    "start_date": "2026-11-03",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "美術館「えき」KYOTO（JR京都駅・ジェイアール京都伊勢丹7F隣接）",
-    "category": "exhibition",
-    "score": 99,
-    "tags": [
-      "展示",
-      "美術",
-      "フェス",
-      "京都",
-      "美術館"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/c026865ee1670d9615.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15368",
-    "categories": [
-      "exhibition"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15368-1.jpg"
-  },
-  {
-    "title": "＜終了しました＞ Creators World session 8 【WORLD KYOTO】",
-    "start_date": "2026-11-03",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "WORLD KYOTO 1階奥「FUJIYAMA」",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/019946238614925e85.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15990",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15990-1.png"
   },
   {
     "title": "蟹 食べ放題と冬のご馳走フェア",
@@ -1046,6 +1038,102 @@
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/kobe-nada-ramen-stamp-rally-01-724x1024.jpg"
   },
   {
+    "title": "秋田慎治with杉山千絵 JazzLive【祇園JTN】",
+    "start_date": "2026-11-04",
+    "end_date": "2027-01-13",
+    "area": "京都",
+    "venue": "祇園JTN",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "祇園JTN"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/4c82ac09d4e5163044.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16192",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16192-1.jpg"
+  },
+  {
+    "title": "ヤマジカズヒデ＆池畑潤二＆細海魚＆隅倉弘至【磔磔】",
+    "start_date": "2026-11-04",
+    "end_date": "2027-01-13",
+    "area": "京都",
+    "venue": "磔磔",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "磔磔"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/10f96a7f1a703fdea1.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16062",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16062-1.jpg"
+  },
+  {
+    "title": "佐々木幸男・山木康世　関西ぶらり旅【都雅都雅】",
+    "start_date": "2026-11-04",
+    "end_date": "2027-01-13",
+    "area": "京都",
+    "venue": "ライブハウス 都雅都雅（トガトガ）",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "ライブハウス 都雅都雅（トガトガ）"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/19cc21acacca9de5b8.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16005",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16005-1.jpg"
+  },
+  {
+    "title": "＜終了しました＞ COSMIC LUST【CLUB METRO】",
+    "start_date": "2026-11-04",
+    "end_date": "2027-01-13",
+    "area": "京都",
+    "venue": "CLUB METRO",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "CLUB METRO"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/3d421f1c48e1af22c8.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15985",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15985-1.png"
+  },
+  {
     "title": "「無差別格闘流 修行の旅 有馬に『らんま1/2』が来た」有馬温泉 2026年11月14日（土） ~2026年12月27日（日） TVアニメ「らんま1/2」と有馬温泉のコラボイベント「無差別格闘流 修行の旅 有馬に『らんま",
     "start_date": "2026-11-14",
     "end_date": "2026-12-27",
@@ -1068,11 +1156,35 @@
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/192f306d732f843f4c49d71bc5c18d36-1024x575.png"
   },
   {
-    "title": "ほくおうふぃーかいべんと 北欧フィーカイベント【WAKASA&CO. KYOTO京都四条店】",
+    "title": "京都食文化会議2027【京都市勧業館みやこめっせ】",
     "start_date": "2026-11-15",
     "end_date": "2027-11-13",
     "area": "京都",
-    "venue": "WAKASA & CO.STYLE 店内",
+    "venue": "京都市勧業館 みやこめっせ 3F 第3展示場",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "展示場",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/305fa837b43fc871b5.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16133",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16133-1.jpg"
+  },
+  {
+    "title": "＜終了しました＞ 京都ハンナリーズ12月16日(水)群馬クレインサンダーズ戦【にっしんでんきアリーナ京都】",
+    "start_date": "2026-11-15",
+    "end_date": "2027-11-13",
+    "area": "京都",
+    "venue": "にっしんでんきアリーナ京都（京都市体育館）",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -1082,108 +1194,13 @@
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/dd29ab15fb84db2033.jpg",
+    "image_url": "images/6954be6845babd42fc.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16180",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16027",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16180-1.jpg"
-  },
-  {
-    "title": "＜終了しました＞ 第1回 四条河原町マルシェ～ものづくりArch～【京都河原町ガーデン】",
-    "start_date": "2026-11-15",
-    "end_date": "2027-11-13",
-    "area": "京都",
-    "venue": "京都河原町ガーデン 1階イベントスペース",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "マルシェ",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/aca24be4fecbd8781c.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16084",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16084-1.jpg"
-  },
-  {
-    "title": "きき酒師と酒蔵代表と楽しむ特別な昼のひととき【齊藤酒造株式会社】",
-    "start_date": "2026-11-15",
-    "end_date": "2027-11-13",
-    "area": "京都",
-    "venue": "齊藤酒造株式会社",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "齊藤酒造株式会社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/f1cf2d74c7026509cb.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16033",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16033-1.png"
-  },
-  {
-    "title": "花背リゾートで「どんど焼きとお餅つき」",
-    "start_date": "2026-11-18",
-    "end_date": "2026-12-25",
-    "area": "京都",
-    "venue": "山村都市交流の森（〒601-1103 京都市左京区花脊八桝町２５０番地）",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/c64daaeaf5dac16ad2.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16179",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16179-1.jpg"
-  },
-  {
-    "title": "期間限定ランチプラン2026　～京の精進料理「泉仙」の仕出しと3階望楼見学～　【旧三井家下鴨別邸】",
-    "start_date": "2026-11-18",
-    "end_date": "2026-12-25",
-    "area": "京都",
-    "venue": "旧三井家下鴨別邸",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "旧三井家下鴨別邸"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/08d9865094cd064e8b.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16154",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16154-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16027-1.jpg"
   },
   {
     "title": "駅ビルクリスマスツリー【京都駅ビル】",
@@ -1208,6 +1225,54 @@
       "tourism"
     ],
     "original_image_url": "https://ja.kyoto.travel/resource/event/16058-1.jpg"
+  },
+  {
+    "title": "きき酒師と酒蔵代表と楽しむ特別な昼のひととき【齊藤酒造株式会社】",
+    "start_date": "2026-11-18",
+    "end_date": "2026-12-25",
+    "area": "京都",
+    "venue": "齊藤酒造株式会社",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "齊藤酒造株式会社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/10f5bab3c18485423d.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16033",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16033-1.png"
+  },
+  {
+    "title": "＜終了しました＞ 京の逸品物語展示会 in 玄想庵",
+    "start_date": "2026-11-18",
+    "end_date": "2026-12-25",
+    "area": "京都",
+    "venue": "玄想庵",
+    "category": "exhibition",
+    "score": 99,
+    "tags": [
+      "展示",
+      "フェス",
+      "京都",
+      "寺社",
+      "玄想庵"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/033f0012b11b1cb3e9.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16013",
+    "categories": [
+      "exhibition"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16013-1.png"
   },
   {
     "title": "冬展 | イベント | グランフロント大阪",
@@ -1255,11 +1320,11 @@
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/04/l/481604_3.jpg"
   },
   {
-    "title": "＜終了しました＞ 東福茶宴【東福寺　本坊庭園】",
+    "title": "泉涌寺の朝参りで、寛永行幸の時代へタイムスリップ。朝粥付きで身も心もととのえる",
     "start_date": "2026-11-20",
-    "end_date": "2027-02-26",
+    "end_date": "2026-12-25",
     "area": "京都",
-    "venue": "東福寺　本坊庭園（方丈）",
+    "venue": "総本山 御寺 泉涌寺",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -1267,16 +1332,40 @@
       "フェス",
       "京都",
       "寺社",
-      "東福寺 本坊庭園（方丈）"
+      "総本山 御寺 泉涌寺"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/580170f72da6153227.png",
+    "image_url": "images/8018d1852cf710bbeb.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15968",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16202",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15968-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16202-1.jpg"
+  },
+  {
+    "title": "＜終了しました＞ こと九条ねぎ奉納祭【上賀茂神社】",
+    "start_date": "2026-11-20",
+    "end_date": "2027-02-26",
+    "area": "京都",
+    "venue": "上賀茂神社",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "上賀茂神社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/a7a5169d9d5726a920.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15989",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15989-1.jpg"
   },
   {
     "title": "第12回ラーメンEXPO 2026 in 万博公園",
@@ -1303,78 +1392,6 @@
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/98/l/168898_6.jpg"
   },
   {
-    "title": "デュオ・ムジョー “trans- 1+1”【京都芸術センター】",
-    "start_date": "2026-11-21",
-    "end_date": "2026-12-26",
-    "area": "京都",
-    "venue": "京都芸術センター",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "京都芸術センター"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/bc71e9debed63adc19.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15884",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15884-1.jpg"
-  },
-  {
-    "title": "にほんこくけんぽう すちゅーでんつ 2027【きょうとせいかだいがくぎゃらりーてらす】 日本国憲法展 students 2027【京都精華大学ギャラリーTerra-S】",
-    "start_date": "2026-11-21",
-    "end_date": "2027-01-31",
-    "area": "京都",
-    "venue": "京都精華大学ギャラリーTerra-S",
-    "category": "car",
-    "score": 99,
-    "tags": [
-      "クルマ",
-      "モータースポーツ",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/d6db33719d9a6a5e57.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16184",
-    "categories": [
-      "car"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16184-1.jpg"
-  },
-  {
-    "title": "【親子限定企画】祇園さゝ木が餅をつく！≪建仁寺塔頭・西来院≫",
-    "start_date": "2026-11-21",
-    "end_date": "2027-03-31",
-    "area": "京都",
-    "venue": "京都祇園 西来院",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "京都祇園 西来院"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/d7d4136856ed431a7c.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16078",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16078-1.jpg"
-  },
-  {
     "title": "くらげのあかりたち【きょうとすいぞくかん】 くらげのあかりたち【京都水族館】",
     "start_date": "2026-11-21",
     "end_date": "2027-03-31",
@@ -1399,35 +1416,11 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16044-1.jpg"
   },
   {
-    "title": "ふゆのあったかすいぞくかん【きょうとすいぞくかん】 冬のあったかすいぞくかん【京都水族館】",
-    "start_date": "2026-11-21",
-    "end_date": "2027-03-31",
-    "area": "京都",
-    "venue": "京都水族館",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "京都水族"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/4d9e6324812723d498.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16045",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16045-1.jpg"
-  },
-  {
-    "title": "Redhair Rosy presents dip. 12 2026-27 COUNTDOWN【CLUB METRO】",
+    "title": "1月イエス、能。「宇髙竜成の部屋」【無鄰菴】",
     "start_date": "2026-11-21",
     "end_date": "2026-12-26",
     "area": "京都",
-    "venue": "CLUB METRO",
+    "venue": "無鄰菴",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -1435,16 +1428,64 @@
       "フェス",
       "京都",
       "寺社",
-      "CLUB METRO"
+      "無鄰菴"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/9354f62dc6a80afa99.png",
+    "image_url": "images/b66eb7594716bfeb80.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15987",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16040",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15987-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16040-1.jpg"
+  },
+  {
+    "title": "映画村文化体験プログラム「文楽」【太秦映画村】",
+    "start_date": "2026-11-21",
+    "end_date": "2027-01-11",
+    "area": "京都",
+    "venue": "太秦映画村内「御池町屋」",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "太秦映画村内「御池町屋」"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/b521499e479c16aef1.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16010",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16010-1.png"
+  },
+  {
+    "title": "「ズボンズ×ザ・シックスブリッツ2マン」【磔磔】",
+    "start_date": "2026-11-25",
+    "end_date": "2027-02-28",
+    "area": "京都",
+    "venue": "磔磔",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "磔磔"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/3d374cad3bf36e84b6.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16123",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16123-1.jpg"
   },
   {
     "title": "うちゅうじんごうこんてん 開館20周年記念特別展示「宇宙人神合懇展」【京都国際マンガミュージアム】",
@@ -1473,53 +1514,6 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/15996-1.jpg"
   },
   {
-    "title": "＜終了しました＞ SOILFUNKNESS【CLUB METRO】",
-    "start_date": "2026-11-25",
-    "end_date": "2027-02-28",
-    "area": "京都",
-    "venue": "CLUB METRO",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "CLUB METRO"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/00b321cf77278508ab.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15969",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15969-1.jpg"
-  },
-  {
-    "title": "遠藤真理子 Smooth Quartet【Live Spot RAG】",
-    "start_date": "2026-11-26",
-    "end_date": "2027-05-09",
-    "area": "京都",
-    "venue": "Live Spot RAG(ライブスポットラグ)",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/537dd4a29bdd49b0b1.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16066",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16066-1.jpg"
-  },
-  {
     "title": "企画展「小栗忠順の生きた時代 小栗と勝海舟」【霊山歴史館】",
     "start_date": "2026-11-26",
     "end_date": "2027-05-09",
@@ -1544,9 +1538,9 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16007-1.jpg"
   },
   {
-    "title": "＜終了しました＞ DEN-EN 2nd year anniversary × DJ Masda【CLUB METRO】",
-    "start_date": "2026-11-26",
-    "end_date": "2027-05-09",
+    "title": "U-zhaan×環ROY×鎮座DOPENESS Oneman Live in Kyoto【CLUB METRO】",
+    "start_date": "2026-11-28",
+    "end_date": "2027-01-18",
     "area": "京都",
     "venue": "CLUB METRO",
     "category": "tourism",
@@ -1559,60 +1553,37 @@
       "CLUB METRO"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/6387ebede29da63239.jpg",
+    "image_url": "images/0e4e6985c9eb77e82a.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15984",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15808",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15984-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15808-1.jpg"
   },
   {
-    "title": "是方博邦 CHRISTMAS SPECIAL DAYS：1『是方博邦＋安藤正容 Guitar Duo』【Live Spot RAG】",
+    "title": "にほんこくけんぽう すちゅーでんつ 2027【きょうとせいかだいがくぎゃらりーてらす】 日本国憲法展 students 2027【京都精華大学ギャラリーTerra-S】",
     "start_date": "2026-11-28",
     "end_date": "2027-01-11",
     "area": "京都",
-    "venue": "Live Spot RAG(ライブスポットラグ)",
-    "category": "tourism",
+    "venue": "京都精華大学ギャラリーTerra-S",
+    "category": "car",
     "score": 99,
     "tags": [
-      "イベント",
+      "クルマ",
+      "モータースポーツ",
       "フェス",
       "京都",
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/8b65da7bcc3532cae5.jpg",
+    "image_url": "images/7cd3e96c444bbddb8c.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15625",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16184",
     "categories": [
-      "tourism"
+      "car"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15625-1.jpg"
-  },
-  {
-    "title": "100万人のクラシックライブ×佐々木酒造コラボイベント",
-    "start_date": "2026-11-28",
-    "end_date": "2027-01-11",
-    "area": "大阪",
-    "venue": "佐々木酒造本店",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "大阪",
-      "寺社",
-      "佐々木酒造本"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/811411b65aa8afcbc0.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16174",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16174-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16184-1.jpg"
   },
   {
     "title": "KYOTO ARCHITECTURE AWARD EXHIBITION 2026 ー京都が選ぶ、新しい名建築ー【京都建築センター】",
@@ -1637,6 +1608,30 @@
       "tourism"
     ],
     "original_image_url": "https://ja.kyoto.travel/resource/event/16031-1.jpg"
+  },
+  {
+    "title": "＜終了しました＞ DJ KRUSH “TOKYØHUM” JAPAN TOUR 2026 in Kyoto【CLUB METRO】",
+    "start_date": "2026-11-28",
+    "end_date": "2027-01-11",
+    "area": "京都",
+    "venue": "CLUB METRO",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "CLUB METRO"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/ecd74fd3dea461f023.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15971",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15971-1.jpg"
   },
   {
     "title": "ドラえもん CHRISTMAS FOR YOU  in LaLaport・LAZONA(クリスマス フォー ユー イン ララポート・ラゾーナ)(ららぽーと 堺)",
@@ -1686,27 +1681,76 @@
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/25/l/625125.jpg"
   },
   {
-    "title": "2027 3/12 矢野嘉子Gion Piano Trio at 【祗園Baja Bluet】",
+    "title": "終（しま）い天神【北野天満宮】",
     "start_date": "2026-12-01",
-    "end_date": "2026-12-27",
+    "end_date": "2026-12-24",
     "area": "京都",
-    "venue": "祗園Baja Bluet バハブラット",
+    "venue": "北野天満宮",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "京都",
-      "寺社"
+      "寺社",
+      "北野天満宮"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/2423ee93ea7d992e45.jpg",
+    "image_url": "images/1a2fa935b246f0aeb9.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16167",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=2338",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16167-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/2338-1.jpg"
+  },
+  {
+    "title": "京の年中行事 當る未歳 吉例顔見世興行 東西合同大歌舞伎",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-24",
+    "area": "京都",
+    "venue": "南座",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "南座"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/a929080b5bff0050a0.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=5748",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/5748-1.jpg"
+  },
+  {
+    "title": "荻野まどか ひとり歌合戦 〜歌とチェロの饗宴〜【祇園JTN】",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-24",
+    "area": "京都",
+    "venue": "祇園JTN",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "祇園JTN"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/3290573d6343521c73.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16152",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16152-1.jpg"
   },
   {
     "title": "にしむらゆうじのひみつ展【大丸ミュージアム京都】",
@@ -1733,51 +1777,28 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/15713-1.jpg"
   },
   {
-    "title": "TADASHI KOTAKE BAND 2027 LIVE！！【Live Spot RAG】",
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-25",
-    "area": "京都",
-    "venue": "Live Spot RAG(ライブスポットラグ)",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/e731ad6d486434f312.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16068",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16068-1.jpg"
-  },
-  {
-    "title": "METRO 37th Anniversary Year Kickoff -LOUIE VEGA JAPAN TOUR 2027-【CLUB METRO】",
+    "title": "アート／音楽／劇場イベント一覧",
     "start_date": "2026-12-02",
     "end_date": "2026-12-21",
     "area": "京都",
-    "venue": "CLUB METRO",
+    "venue": "京都",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "京都",
-      "寺社",
-      "CLUB METRO"
+      "ホール",
+      "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/29225386e4549ebf9c.jpg",
+    "image_url": "images/2c0137fcb7fd80506f.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16046",
+    "source_url": "https://ja.kyoto.travel/event/search.php?category_id=2",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16046-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_event.jpg"
   },
   {
     "title": "京都WOOD MUSEUM【京都文化博物館】",
@@ -1804,28 +1825,28 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16102-1.jpg"
   },
   {
-    "title": "野村佐紀子 Sakiko Nomura 写真展『Lirio』【Photo Gallery & Photobooks Cafe 芥（Aquta）】",
+    "title": "Redhair Rosy presents dip. 12 2026-27 COUNTDOWN【CLUB METRO】",
     "start_date": "2026-12-04",
     "end_date": "2026-12-27",
     "area": "京都",
-    "venue": "Photo Gallery & Photobooks Cafe 芥（Aquta）",
-    "category": "exhibition",
+    "venue": "CLUB METRO",
+    "category": "tourism",
     "score": 99,
     "tags": [
-      "展示",
-      "写真",
+      "イベント",
       "フェス",
       "京都",
-      "カフェ"
+      "寺社",
+      "CLUB METRO"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/d9ddcee74b971e05ae.jpg",
+    "image_url": "images/20a13f1e2886b69311.png",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15960",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15987",
     "categories": [
-      "exhibition"
+      "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15960-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15987-1.png"
   },
   {
     "title": "GIVEマシン プロジェクト2026\t\t\t\t\t\t\t\t\t\t\t | イベント | グランフロント大阪",
@@ -1874,30 +1895,6 @@
     ]
   },
   {
-    "title": "中村隼人トークショー【ホテルオークラ京都】",
-    "start_date": "2026-12-05",
-    "end_date": "2027-02-07",
-    "area": "京都",
-    "venue": "ホテルオークラ京都",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "ホテルオークラ京都"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/942c0a4ce8eb85b4af.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16181",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16181-1.jpg"
-  },
-  {
     "title": "新京都（いまきょうと）【ギャルリーためなが京都】",
     "start_date": "2026-12-05",
     "end_date": "2027-01-11",
@@ -1922,9 +1919,9 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16014-1.png"
   },
   {
-    "title": "＜終了しました＞ DJ KRUSH “TOKYØHUM” JAPAN TOUR 2026 in Kyoto【CLUB METRO】",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-23",
+    "title": "＜終了しました＞ DEN-EN 2nd year anniversary × DJ Masda【CLUB METRO】",
+    "start_date": "2026-12-05",
+    "end_date": "2027-01-11",
     "area": "京都",
     "venue": "CLUB METRO",
     "category": "tourism",
@@ -1937,13 +1934,37 @@
       "CLUB METRO"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/7352e62bda72d7b2a8.jpg",
+    "image_url": "images/26f8e136b8ef0e2b62.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15971",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15984",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15971-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15984-1.jpg"
+  },
+  {
+    "title": "鎌谷徹太郎「虚実の閾」【両足院】",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-23",
+    "area": "京都",
+    "venue": "両足院",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "両足院"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/8fcfbcb51cd8fcc4d7.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15952",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15952-1.png"
   },
   {
     "title": "Read；Borges【bluebookgallery】",
@@ -1970,169 +1991,71 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16137-1.jpg"
   },
   {
-    "title": "京都食文化会議2027【京都市勧業館みやこめっせ】",
-    "start_date": "2026-12-08",
-    "end_date": "2027-02-14",
-    "area": "京都",
-    "venue": "京都市勧業館 みやこめっせ 3F 第3展示場",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "展示場",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/03e4313b42fbd30723.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16133",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16133-1.jpg"
-  },
-  {
-    "title": "ハイアット リージェンシー 京都 グランドフィナーレ感謝祭 2027",
-    "start_date": "2026-12-11",
-    "end_date": "2027-02-14",
-    "area": "京都",
-    "venue": "会場：ハイアット リージェンシー 京都「ザ・ボールルーム」",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/2f773642a4994bd177.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16147",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16147-1.png"
-  },
-  {
-    "title": "『Kyoto Kitayama Christmas Park 2026』【Re.Nova北山】　ライトアップ",
+    "title": "『Kyoto Kitayama Christmas Park 2026』【Re.Nova北山】 ライトアップ",
     "start_date": "2026-12-11",
     "end_date": "2026-12-25",
     "area": "京都",
-    "venue": "Re.Nova北山（京都府京都市左京区下鴨半木町1番4）",
-    "category": "tourism",
+    "venue": "京都",
+    "category": "food",
     "score": 99,
     "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
+      "食・グルメ",
+      "京都"
     ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/bdbbc6550389190827.jpg",
+    "description": "グルメ／マーケット／その他 夜観光 2026年12月11日（金）～12月25日（金） 『Kyoto Kitayama Christmas Park 2026』【Re.Nova北山】 ライトアップ",
+    "image_url": "images/c8f7cb51a10cbd9395.jpg",
     "source": "京都観光Navi",
     "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16052",
     "categories": [
-      "tourism"
+      "food"
     ],
     "original_image_url": "https://ja.kyoto.travel/resource/event/16052-1.jpg"
   },
   {
-    "title": "京都駅ビルにサンタがやってきた！【京都駅ビル】",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-25",
-    "area": "京都",
-    "venue": "京都駅ビル各所",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "駅",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/937f89cbe614f12869.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16057",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16057-1.jpg"
-  },
-  {
-    "title": "＜終了しました＞ 京都ハンナリーズ12月16日(水)群馬クレインサンダーズ戦【にっしんでんきアリーナ京都】",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-25",
-    "area": "京都",
-    "venue": "にっしんでんきアリーナ京都（京都市体育館）",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/4c986ec4cc9c21d681.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16027",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16027-1.jpg"
-  },
-  {
-    "title": "映画村文化体験プログラム「文楽」【太秦映画村】",
+    "title": "花背リゾートで「どんど焼きとお餅つき」",
     "start_date": "2026-12-11",
     "end_date": "2027-02-14",
     "area": "京都",
-    "venue": "太秦映画村内「御池町屋」",
+    "venue": "山村都市交流の森（〒601-1103 京都市左京区花脊八桝町２５０番地）",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "京都",
-      "寺社",
-      "太秦映画村内「御池町屋」"
+      "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/53960242700c119e2f.png",
+    "image_url": "images/ca19323d2b56dec402.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16010",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16179",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16010-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16179-1.jpg"
   },
   {
-    "title": "＜終了しました＞ こと九条ねぎ奉納祭【上賀茂神社】",
+    "title": "＜終了しました＞ 蜂蜜酒（ミード）カクテルとチーズを楽しむペアリングイベント【京都蜂蜜酒醸造所】",
     "start_date": "2026-12-11",
     "end_date": "2026-12-25",
     "area": "京都",
-    "venue": "上賀茂神社",
+    "venue": "京都蜂蜜酒醸造所（京都市中京区室町通丸太町下ル道場町18）",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "京都",
-      "寺社",
-      "上賀茂神社"
+      "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/9e1fb61b557d899638.jpg",
+    "image_url": "images/c8eb34e90818ebba52.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15989",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16076",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15989-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16076-1.jpg"
   },
   {
     "title": "さいたんさい 歳旦祭",
@@ -2157,78 +2080,6 @@
       "tourism"
     ],
     "original_image_url": "https://ja.kyoto.travel/resource/event/16171-1.jpg"
-  },
-  {
-    "title": "荻野まどか ひとり歌合戦 〜歌とチェロの饗宴〜【祇園JTN】",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-25",
-    "area": "京都",
-    "venue": "祇園JTN",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "祇園JTN"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/a94c6ab2cb82b9b8fc.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16152",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16152-1.jpg"
-  },
-  {
-    "title": "＜終了しました＞ 泉涌寺 大根焚き（だいこんだき）【御寺 泉涌寺】",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-31",
-    "area": "京都",
-    "venue": "御寺 泉涌寺",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "御寺 泉涌寺"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/05933f2a62b5d86d0c.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15962",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15962-1.jpg"
-  },
-  {
-    "title": "2026年～2027年 年末年始 営業時間のご案内",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-20",
-    "area": "大阪",
-    "venue": "アクセス 駐車場情報 立体 平面",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "大阪",
-      "商業施設",
-      "公園",
-      "アクセス 駐車場情報 立体 平面"
-    ],
-    "description": "いつもセブンパーク天美をご利用いただきありがとうございます。年末年始の館全体の営業時間ならびに専門店休業日をお知らせいたします。【セブンパーク天美】12/30(水)まで通常営業12/31(木)～1/1(金・祝)専門店街10:00～20:00　レストラン　11:00～20:001/2(土)以降は通常営業【TOHOシネマズ】年末年始営業してお",
-    "image_url": "images/74cfc92ae1c6aab3c1.jpg",
-    "source": "セブンパーク天美",
-    "source_url": "https://amami.sevenpark.jp/event/3100014316/",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100014316/img_3sjlj9jkd0cgk.jpg"
   },
   {
     "title": "【連続公開】駒井家住宅にピーターラビット™がやってきた！～未来へ繋ぐ風景～",
@@ -2279,11 +2130,11 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16088-1.png"
   },
   {
-    "title": "大徳寺塔頭・通常非公開の「孤篷庵」へ  小堀遠州が極めた美の世界を訪ねて",
+    "title": "＜終了しました＞ the ONEMAN show “ヤンス”【CLUB METRO】",
     "start_date": "2026-12-14",
-    "end_date": "2026-12-27",
+    "end_date": "2026-12-26",
     "area": "京都",
-    "venue": "集合：大徳寺 総門前（大徳寺通側）",
+    "venue": "CLUB METRO",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -2291,23 +2142,23 @@
       "フェス",
       "京都",
       "寺社",
-      "集合：大徳寺 総門前（大徳寺通側）"
+      "CLUB METRO"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/4293b2da74e07724fe.jpg",
+    "image_url": "images/dfda6c61c38366c85e.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16071",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15972",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16071-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15972-1.jpg"
   },
   {
-    "title": "観象 KANSHŌ ― 象の生成、象外への展開【京都府立文化芸術会館】",
+    "title": "京都芸術大学イルミネーション2026",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-24",
     "area": "京都",
-    "venue": "京都府立文化芸術会館 2階展示室",
+    "venue": "京都芸術大学 大階段前",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -2315,64 +2166,16 @@
       "フェス",
       "京都",
       "寺社",
-      "京都府立文化芸術会館 2階展示室"
+      "京都芸術大学 大階段前"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/01665957af1ce36496.jpg",
+    "image_url": "images/60acc5d99ede44d703.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16082",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=13419",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16082-1.jpg"
-  },
-  {
-    "title": "ヤマジカズヒデ＆池畑潤二＆細海魚＆隅倉弘至【磔磔】",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "磔磔",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "磔磔"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/975f42b307b4ed1e57.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16062",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16062-1.jpg"
-  },
-  {
-    "title": "佐々木幸男・山木康世　関西ぶらり旅【都雅都雅】",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "ライブハウス 都雅都雅（トガトガ）",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "ライブハウス 都雅都雅（トガトガ）"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/2733d39bb0e2174934.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16005",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16005-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/13419-1.jpg"
   },
   {
     "title": "アニメーション 呪術廻戦展「懐玉・玉折」「渋谷事変」(兵庫)",
@@ -2422,28 +2225,27 @@
     ]
   },
   {
-    "title": "『スタジオジブリ企画制作 白隠さんの禅』京都展【京都市京セラ美術館 新館 東山キューブ】",
+    "title": "岡本辰春 新浮世絵展【岡文織物・榎邸ギャラリー】",
     "start_date": "2026-12-17",
-    "end_date": "2027-01-11",
+    "end_date": "2026-12-22",
     "area": "京都",
-    "venue": "京都市京セラ美術館 新館 東山キューブ",
-    "category": "exhibition",
+    "venue": "京都",
+    "category": "car",
     "score": 99,
     "tags": [
-      "展示",
-      "美術",
-      "フェス",
+      "クルマ",
+      "モータースポーツ",
       "京都",
-      "美術館"
+      "ホール"
     ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/47d1499422efc93640.jpg",
+    "description": "アート／音楽／劇場 2026年12月17日（木）〜12月22日（火） 岡本辰春 新浮世絵展【岡文織物・榎邸ギャラリー】 #雨の日も楽しめる #アート #二条城・西陣",
+    "image_url": "images/cf094a8c212f08f45b.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15402",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16139",
     "categories": [
-      "exhibition"
+      "car"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15402-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16139-1.jpg"
   },
   {
     "title": "葵祭「有料観覧席」",
@@ -2469,31 +2271,7 @@
     "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_major_aoi.jpg"
   },
   {
-    "title": "岡本辰春　新浮世絵展【岡文織物・榎邸ギャラリー】",
-    "start_date": "2026-12-17",
-    "end_date": "2026-12-22",
-    "area": "京都",
-    "venue": "岡文織物・榎邸ギャラリー",
-    "category": "car",
-    "score": 99,
-    "tags": [
-      "クルマ",
-      "モータースポーツ",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/2730f138a2ac4127d8.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16139",
-    "categories": [
-      "car"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16139-1.jpg"
-  },
-  {
-    "title": "「ズボンズ×ザ・シックスブリッツ2マン」【磔磔】",
+    "title": "メトロロ NEW ALBUM 「まだら」 レコ発ツアー 2026-2027【磔磔】",
     "start_date": "2026-12-17",
     "end_date": "2026-12-22",
     "area": "京都",
@@ -2508,18 +2286,42 @@
       "磔磔"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/6af295c6a48f382b43.jpg",
+    "image_url": "images/096408e1bca535c7fb.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16123",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16124",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16123-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16124-1.jpg"
   },
   {
-    "title": "＜終了しました＞ BONG BROS RECORDS PRESENTS BORN FREE 15th ANNIVERSARY【CLUB METRO】",
+    "title": "磔磔・新年餅つき大会2027【磔磔】",
     "start_date": "2026-12-17",
     "end_date": "2026-12-22",
+    "area": "京都",
+    "venue": "磔磔",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "磔磔"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/be048476416e3c5c72.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16061",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16061-1.png"
+  },
+  {
+    "title": "METRO 37th Anniversary Year Kickoff -LOUIE VEGA JAPAN TOUR 2027-【CLUB METRO】",
+    "start_date": "2026-12-17",
+    "end_date": "2027-01-11",
     "area": "京都",
     "venue": "CLUB METRO",
     "category": "tourism",
@@ -2532,20 +2334,20 @@
       "CLUB METRO"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/dc0cd171fbf42ed0e1.jpg",
+    "image_url": "images/7091eb95638a6bb112.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15975",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16046",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15975-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16046-1.jpg"
   },
   {
-    "title": "松栄堂×無鄰菴　いいセンス！インセンスの時間。 -京都の日本庭園で香の世界に親しむ-(12月)【無鄰菴】",
-    "start_date": "2026-12-18",
-    "end_date": "2027-01-31",
+    "title": "＜終了しました＞ 0番線と夜明け前 2ndアルバム「出町柳アイロニー」レコ発ツアー【CLUB METRO】",
+    "start_date": "2026-12-17",
+    "end_date": "2027-01-11",
     "area": "京都",
-    "venue": "無鄰菴",
+    "venue": "CLUB METRO",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -2553,37 +2355,16 @@
       "フェス",
       "京都",
       "寺社",
-      "無鄰菴"
+      "CLUB METRO"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/d315ce648d1e378a42.jpg",
+    "image_url": "images/57290f84a554ff0d4d.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16197",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15973",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16197-1.jpg"
-  },
-  {
-    "title": "【12/19(土)・20(日)】ムラマツフルート点検会&試奏会開催！ | イベント | グランフロント大阪",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-20",
-    "area": "大阪",
-    "venue": "開催場所 島村楽器クラシック / 北館 5F",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "大阪",
-      "商業施設"
-    ],
-    "description": "グランフロント大阪の公式サイト。グランフロント大阪のワクワクするイベント情報を是非チェックしてください。",
-    "image_url": "",
-    "source": "グランフロント大阪",
-    "source_url": "https://www.grandfront-osaka.jp/event/5722/",
-    "categories": [
-      "tourism"
-    ]
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15973-1.jpg"
   },
   {
     "title": "Christmas Gift...♡ | イベント | グランフロント大阪",
@@ -2605,6 +2386,27 @@
     "categories": [
       "tourism"
     ]
+  },
+  {
+    "title": "Identity V Elegant Easter Garden オンリーショップ in アニメイト",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-03",
+    "area": "大阪",
+    "venue": "大阪",
+    "category": "anime",
+    "score": 99,
+    "tags": [
+      "アニメ・ゲーム",
+      "大阪"
+    ],
+    "description": "【開催期間】2027年4月24日(土)～2027年5月9日(日)【対象店舗】オンリーショップ店舗：池袋本店7F SOUTH応援店：仙台店、札幌店、名古屋店、秋葉原店、ラシック福岡天神店、広島店、大阪日本橋店、横浜ビブレ店、梅田店",
+    "image_url": "images/257aeb9ed90769139e.webp",
+    "source": "アニメイト大阪日本橋",
+    "source_url": "https://www.animate.co.jp/onlyshop/55138/",
+    "categories": [
+      "anime"
+    ],
+    "original_image_url": "https://www.animate.co.jp/assets/uploads/2026/12/1797566825-5f364c0225b21772f9b10f0aeb7f85e7.jpg"
   },
   {
     "title": "呪術廻戦 ファントムパレード 幻影夜行本舗 3rd anniversary POP UP STORE",
@@ -2629,7 +2431,7 @@
     "original_image_url": "https://www.animate.co.jp/assets/uploads/2026/11/1792730040-536cfc9851746defd176e42494927165-1920x1355.jpg"
   },
   {
-    "title": "Identity V Elegant Easter Garden オンリーショップ in アニメイト",
+    "title": "TVアニメ『春夏秋冬代行者 春の舞』オンリーショップ in アニメイト",
     "start_date": "2026-12-19",
     "end_date": "2027-01-03",
     "area": "大阪",
@@ -2638,16 +2440,18 @@
     "score": 99,
     "tags": [
       "アニメ・ゲーム",
-      "大阪"
+      "大阪",
+      "春夏秋冬代行者 春の舞",
+      "TVアニメ『春夏秋冬代行者 春の舞』"
     ],
-    "description": "【開催期間】2027年4月24日(土)～2027年5月9日(日)【対象店舗】オンリーショップ店舗：池袋本店7F SOUTH応援店：仙台店、札幌店、名古屋店、秋葉原店、ラシック福岡天神店、広島店、大阪日本橋店、横浜ビブレ店、梅田店",
-    "image_url": "images/257aeb9ed90769139e.webp",
+    "description": "＜池袋本店3Fわくわくスペース＞2026年12月5日(土)～2026年12月20日(日)＜仙台店＞2026年12月26日(土)～2027年1月11日(月・祝)＜大阪日本橋店＞2027年1月16日(土)～2027年1月31日(日)",
+    "image_url": "images/feb08e9e9fbcd68a72.webp",
     "source": "アニメイト大阪日本橋",
-    "source_url": "https://www.animate.co.jp/onlyshop/55138/",
+    "source_url": "https://www.animate.co.jp/onlyshop/53280/",
     "categories": [
       "anime"
     ],
-    "original_image_url": "https://www.animate.co.jp/assets/uploads/2026/12/1797566825-5f364c0225b21772f9b10f0aeb7f85e7.jpg"
+    "original_image_url": "https://www.animate.co.jp/assets/uploads/2026/11/1793759590-8c114a295b47250173e5398cd2a2b29a.jpg"
   },
   {
     "title": "『崩壊：スターレイル』星神★アッハ　実装記念オンリーショップ",
@@ -2670,29 +2474,6 @@
       "anime"
     ],
     "original_image_url": "https://www.animate.co.jp/assets/uploads/2026/10/1794546155-beb7e287e8c7b1c81cba603c17b57339-1920x1356.jpg"
-  },
-  {
-    "title": "TVアニメ『春夏秋冬代行者 春の舞』オンリーショップ in アニメイト",
-    "start_date": "2026-12-19",
-    "end_date": "2027-01-03",
-    "area": "大阪",
-    "venue": "大阪",
-    "category": "anime",
-    "score": 99,
-    "tags": [
-      "アニメ・ゲーム",
-      "大阪",
-      "春夏秋冬代行者 春の舞",
-      "TVアニメ『春夏秋冬代行者 春の舞』"
-    ],
-    "description": "＜池袋本店3Fわくわくスペース＞2026年12月5日(土)～2026年12月20日(日)＜仙台店＞2026年12月26日(土)～2027年1月11日(月・祝)＜大阪日本橋店＞2027年1月16日(土)～2027年1月31日(日)",
-    "image_url": "images/feb08e9e9fbcd68a72.webp",
-    "source": "アニメイト大阪日本橋",
-    "source_url": "https://www.animate.co.jp/onlyshop/53280/",
-    "categories": [
-      "anime"
-    ],
-    "original_image_url": "https://www.animate.co.jp/assets/uploads/2026/11/1793759590-8c114a295b47250173e5398cd2a2b29a.jpg"
   },
   {
     "title": "文字化化 Star Wandering オンリーショップ",
@@ -2811,56 +2592,9 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16101-1.jpg"
   },
   {
-    "title": "幕末維新殉難志士慰霊祭",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "霊明神社（京都市東山区清閑寺霊山町25）",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/b5ae592e42f52497d4.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16035",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16035-1.jpg"
-  },
-  {
-    "title": "京の都クリスマスマーケットin木屋町【立誠ひろば】",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "立誠ひろば",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "立誠ひろば"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/665b0c531a80abc95a.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16053",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16053-1.png"
-  },
-  {
     "title": "伝統行事イベント一覧",
     "start_date": "2026-12-19",
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-22",
     "area": "京都",
     "venue": "京都",
     "category": "tourism",
@@ -2881,104 +2615,176 @@
     "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_event.jpg"
   },
   {
-    "title": "グルメ／マーケット／その他イベント一覧",
+    "title": "かぼちゃ供養【矢田寺】",
     "start_date": "2026-12-19",
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-22",
     "area": "京都",
-    "venue": "京都",
-    "category": "food",
+    "venue": "矢田寺",
+    "category": "tourism",
     "score": 99,
     "tags": [
-      "食・グルメ",
+      "イベント",
       "フェス",
       "京都",
-      "寺社"
+      "寺社",
+      "矢田寺"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/9897baa234637dd4c8.jpg",
+    "image_url": "images/9ea3808f6d8747a964.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/search.php?category_id=4",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=3801",
     "categories": [
-      "food"
+      "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_event.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/3801-1.jpg"
   },
   {
-    "title": "自分だけの干支飾り『未』を彫ってみよう",
+    "title": "納めの地蔵【鈴虫寺】",
     "start_date": "2026-12-19",
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-22",
+    "area": "京都",
+    "venue": "華厳寺（鈴虫寺）",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "華厳寺（鈴虫寺）"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/c67ed1f543f54c4ba2.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=5116",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/5116-1.jpg"
+  },
+  {
+    "title": "第37回　洛中らくご会【本妙寺】",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-17",
+    "area": "京都",
+    "venue": "本妙寺",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "本妙寺"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/e76b7f992981e2a167.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16203",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16203-1.png"
+  },
+  {
+    "title": "中村隼人トークショー【ホテルオークラ京都】",
+    "start_date": "2026-12-19",
+    "end_date": "2027-02-28",
+    "area": "京都",
+    "venue": "ホテルオークラ京都",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "ホテルオークラ京都"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/1574234b413165b59e.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16181",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16181-1.jpg"
+  },
+  {
+    "title": "100万人のクラシックライブ×佐々木酒造コラボイベント",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-17",
     "area": "大阪",
-    "venue": "霊明神社（京都市東山区清閑寺霊山町25）",
+    "venue": "佐々木酒造本店",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "大阪",
+      "寺社",
+      "佐々木酒造本"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/98da0f646e259b3615.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16174",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16174-1.png"
+  },
+  {
+    "title": "TADASHI KOTAKE BAND 2027 LIVE！！【Live Spot RAG】",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-17",
+    "area": "京都",
+    "venue": "Live Spot RAG(ライブスポットラグ)",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
       "京都",
       "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/9da948926d9d6e8761.jpg",
+    "image_url": "images/4c50976a13f08d41ff.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16189",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16068",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16189-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16068-1.jpg"
   },
   {
-    "title": "メトロロ NEW ALBUM 「まだら」 レコ発ツアー 2026-2027【磔磔】",
+    "title": "同立ブラスソロイスツ 第10回記念演奏会【京都コンサートホール アンサンブルホールムラタ】",
     "start_date": "2026-12-19",
     "end_date": "2027-02-28",
     "area": "京都",
-    "venue": "磔磔",
+    "venue": "京都コンサートホール アンサンブルホールムラタ",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
       "フェス",
       "京都",
-      "寺社",
-      "磔磔"
+      "ホール",
+      "寺社"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/2da96fc8fae6ee279a.jpg",
+    "image_url": "images/9ef76bc0bf1d2c3770.png",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16124",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16054",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16124-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16054-1.png"
   },
   {
-    "title": "1月イエス、能。「宇髙竜成の部屋」【無鄰菴】",
+    "title": "hommy【CLUB METRO】",
     "start_date": "2026-12-19",
-    "end_date": "2027-04-11",
-    "area": "京都",
-    "venue": "無鄰菴",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "無鄰菴"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/da7c9917cab3bdcf7a.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16040",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16040-1.jpg"
-  },
-  {
-    "title": "＜終了しました＞ 0番線と夜明け前 2ndアルバム「出町柳アイロニー」レコ発ツアー【CLUB METRO】",
-    "start_date": "2026-12-19",
-    "end_date": "2027-01-17",
+    "end_date": "2027-02-28",
     "area": "京都",
     "venue": "CLUB METRO",
     "category": "tourism",
@@ -2991,59 +2797,109 @@
       "CLUB METRO"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/06bd266ead0d3228a1.jpg",
+    "image_url": "images/c7e5839bad3cf345b4.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15973",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16047",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15973-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16047-1.jpg"
   },
   {
-    "title": "(日) christmas at yours Live2026 ~with Strings~",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "area": "大阪",
-    "venue": "ATC",
+    "title": "クリスマスチャリティコンサートVol.17 聖夜の響き～メサイアとミュージカル～【京都市立京都堀川音楽高等学校　音楽ホール】",
+    "start_date": "2026-12-19",
+    "end_date": "2027-04-11",
+    "area": "京都",
+    "venue": "京都市立京都堀川音楽高等学校　音楽ホール",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
-      "大阪",
-      "ATC"
-    ],
-    "description": "2026.12.20(日) christmas at yours Live2026 ~with Strings~",
-    "image_url": "images/18fb832c86f391c8e9.jpg",
-    "source": "ATC",
-    "source_url": "https://www.atc-co.com/event/christmas-at-yours-live2026/",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://www.atc-co.com/atcdir/wp-content/uploads/2026/11/IMG_1086-560x793.jpeg"
-  },
-  {
-    "title": "MUSIC BUSKER IN UMEKITA AWARD Vol.12 | イベント | グランフロント大阪",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "area": "大阪",
-    "venue": "開催場所 うめきたSHIPホール",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "大阪",
-      "商業施設",
+      "フェス",
+      "京都",
       "ホール",
-      "開催場所 うめきたSHIP"
+      "寺社"
     ],
-    "description": "グランフロント大阪の公式サイト。グランフロント大阪のワクワクするイベント情報を是非チェックしてください。",
-    "image_url": "images/2dc58ca4020802a5a4.jpg",
-    "source": "グランフロント大阪",
-    "source_url": "https://www.grandfront-osaka.jp/event/5839/",
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/56981324ebec39eab7.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16030",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://www.grandfront-osaka.jp/files/20251111/8638bd440a02742cffe7782c21fbc30399d251d1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16030-1.png"
+  },
+  {
+    "title": "幽体コミュニケーションズ 東名京ツアー『忘れざかりの人たち』京都編【UrBANGUILD】",
+    "start_date": "2026-12-19",
+    "end_date": "2027-02-28",
+    "area": "京都",
+    "venue": "UrBANGUILD",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "UrBANGUILD"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/7615f5053c0f9137ed.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16011",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16011-1.png"
+  },
+  {
+    "title": "＜終了しました＞ SOILFUNKNESS【CLUB METRO】",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-16",
+    "area": "京都",
+    "venue": "CLUB METRO",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "CLUB METRO"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/862efe18b00749c1cc.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15969",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15969-1.jpg"
+  },
+  {
+    "title": "＜終了しました＞ 泉涌寺 大根焚き（だいこんだき）【御寺 泉涌寺】",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-22",
+    "area": "京都",
+    "venue": "御寺 泉涌寺",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "御寺 泉涌寺"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/9d41e6b45cc22ca080.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15962",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15962-1.jpg"
   },
   {
     "title": "CHIRISTMAS DINNER & LUNCH 2026 | イベント | グランフロント大阪",
@@ -3065,30 +2921,6 @@
     "categories": [
       "tourism"
     ]
-  },
-  {
-    "title": "THE BEAT GARDEN New Single「エスコート」発売記念ミニライブ&握手会開催決定＠セブンパーク天美",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "area": "大阪",
-    "venue": "セブンパーク天美 ：セブンパーク天美 1F AMAMI STADIUM ◆",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "大阪",
-      "天美",
-      "商業施設",
-      "公園"
-    ],
-    "description": "サービス ニュース 催事開催はこちら セブンパークについて イベント協賛・広告出稿 環境への取り組み 安心安全への取り組み SDGs SDGs テナント出店を検討中の方はこちら 催事開催はこちら アクセス 平面 立体 トップ イベント THE BEAT GARDEN New Single「エスコート」発売記念ミニライブ&握手会開催決定＠セブンパーク天美 EV",
-    "image_url": "images/68bb3e3e2fbc29a2c7.jpg",
-    "source": "セブンパーク天美",
-    "source_url": "https://amami.sevenpark.jp/event/3100014276",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100014276/img_3sh80ub4ficks.jpg"
   },
   {
     "title": "「Grand Santa Parade in UMEKITA」2026 | イベント | グランフロント大阪",
@@ -3157,6 +2989,53 @@
       "tourism"
     ],
     "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100014304/1796908547527.jpg"
+  },
+  {
+    "title": "まち歩き／ツアー／体験イベント一覧",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-27",
+    "area": "京都",
+    "venue": "京都",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/e6ac990ba5d71ae6ea.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/search.php?category_id=3",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_event.jpg"
+  },
+  {
+    "title": "夜のすいぞくかん～冬の季（とき）～【京都水族館】",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-27",
+    "area": "京都",
+    "venue": "京都水族館",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "京都水族"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/b6331f6a2ac5e2ed1a.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16204",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16204-1.png"
   },
   {
     "title": "クリスマスイベント【ダブルツリーbyヒルトン京都駅】",
@@ -3325,30 +3204,6 @@
     "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100014230/img_3sfvfsx3mqyok.jpg"
   },
   {
-    "title": "ベビーカステラ販売 カステラのきもち大阪店",
-    "start_date": "2026-12-28",
-    "end_date": "2026-12-28",
-    "area": "大阪",
-    "venue": "セブンパーク天美 屋外 Ennichi Park",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "大阪",
-      "天美",
-      "商業施設",
-      "公園"
-    ],
-    "description": "サービス ニュース 催事開催はこちら セブンパークについて イベント協賛・広告出稿 環境への取り組み 安心安全への取り組み SDGs SDGs テナント出店を検討中の方はこちら 催事開催はこちら アクセス 平面 立体 トップ イベント ベビーカステラ販売 カステラのきもち大阪店 EVENT | イベント 掲載日：2026/12/14 ※画像をクリックすると拡",
-    "image_url": "images/80818dfc0e77dbb5b5.jpg",
-    "source": "セブンパーク天美",
-    "source_url": "https://amami.sevenpark.jp/event/3100013940",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100013940/img_3qh8bk5xma2o8.jpg"
-  },
-  {
     "title": "ヤクルト腸活まつり",
     "start_date": "2026-12-28",
     "end_date": "2026-12-28",
@@ -3373,58 +3228,35 @@
     "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100014133/img_3sdf79bsekkk8.jpg"
   },
   {
-    "title": "わかさのおけいこ わかさのおけいこ【WAKASA&CO. 】",
-    "start_date": "2026-12-29",
-    "end_date": "2027-01-04",
-    "area": "京都",
-    "venue": "WAKASA&CO. 京都四条店2階　わかさの舞台",
+    "title": "ベビーカステラ販売 カステラのきもち大阪店",
+    "start_date": "2026-12-28",
+    "end_date": "2026-12-28",
+    "area": "大阪",
+    "venue": "セブンパーク天美 屋外 Ennichi Park",
     "category": "tourism",
     "score": 99,
     "tags": [
       "イベント",
-      "フェス",
-      "京都",
-      "寺社"
+      "大阪",
+      "天美",
+      "商業施設",
+      "公園"
     ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/52107078e2e2c8439a.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=14121",
+    "description": "サービス ニュース 催事開催はこちら セブンパークについて イベント協賛・広告出稿 環境への取り組み 安心安全への取り組み SDGs SDGs テナント出店を検討中の方はこちら 催事開催はこちら アクセス 平面 立体 トップ イベント ベビーカステラ販売 カステラのきもち大阪店 EVENT | イベント 掲載日：2026/12/14 ※画像をクリックすると拡",
+    "image_url": "images/80818dfc0e77dbb5b5.jpg",
+    "source": "セブンパーク天美",
+    "source_url": "https://amami.sevenpark.jp/event/3100013940",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/14121-1.jpg"
+    "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100013940/img_3qh8bk5xma2o8.jpg"
   },
   {
-    "title": "「一願成就祈願スタンプラリー」～願いはひとつ。巡り、運び、祈りで結ぶ～",
+    "title": "京の職人が伝える工芸体験・水引細工【職人制作のお土産付】",
     "start_date": "2026-12-29",
     "end_date": "2027-01-04",
     "area": "京都",
-    "venue": "①北野天満宮　宝物殿",
-    "category": "car",
-    "score": 99,
-    "tags": [
-      "クルマ",
-      "モータースポーツ",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/707e82357e288c0588.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=14847",
-    "categories": [
-      "car"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/14847-1.jpg"
-  },
-  {
-    "title": "夜のすいぞくかん～冬の季（とき）～【京都水族館】",
-    "start_date": "2026-12-29",
-    "end_date": "2027-01-04",
-    "area": "京都",
-    "venue": "京都水族館",
+    "venue": "水引工房　結丸",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -3432,16 +3264,63 @@
       "フェス",
       "京都",
       "寺社",
-      "京都水族"
+      "水引工房 結丸"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/dc3b913f930ad5b14d.png",
+    "image_url": "images/068b563f3e9578ecdc.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16204",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15883",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16204-1.png"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15883-1.jpg"
+  },
+  {
+    "title": "松栄堂×無鄰菴　いいセンス！インセンスの時間。 -京都の日本庭園で香の世界に親しむ-(12月)【無鄰菴】",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-04",
+    "area": "京都",
+    "venue": "無鄰菴",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "無鄰菴"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/bc6f54c852db04f365.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16197",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16197-1.jpg"
+  },
+  {
+    "title": "西陣織手織工房と京町家見学【帯屋捨松】",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-04",
+    "area": "京都",
+    "venue": "帯屋捨松（おびやすてまつ）工房（製造部）・本社",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/8516bee699d2e49e6e.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=12775",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/12775-1.jpg"
   },
   {
     "title": "【期間限定＜初出店＞】POP UP SHOP開催の​ご案内 「京都・高島屋」で、​美しさを​ひらく​14日間。",
@@ -3492,124 +3371,6 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16106-1.jpg"
   },
   {
-    "title": "【無鄰菴】季節の限定茶菓子席～二十四節気にあわせて～「小寒」",
-    "start_date": "2026-12-29",
-    "end_date": "2027-01-04",
-    "area": "京都",
-    "venue": "無鄰菴",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "無鄰菴"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/b6f499632ef66d80ec.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16105",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16105-1.jpg"
-  },
-  {
-    "title": "歴彩館こどもカレッジ伝統工芸講座 「あなたもキモノデザイナー」【京都府立京都学・歴彩館】",
-    "start_date": "2026-12-29",
-    "end_date": "2027-01-04",
-    "area": "京都",
-    "venue": "京都府立京都学・歴彩館 1階 小ホール",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "ホール",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/c0b70bbecc0f7327dc.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16098",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16098-1.jpg"
-  },
-  {
-    "title": "京都祇園・歴史と開運スポット散策ツアー【京都市東山・祇園エリア】",
-    "start_date": "2026-12-29",
-    "end_date": "2027-01-04",
-    "area": "京都",
-    "venue": "京都市東山・祇園エリア",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "京都市東山・祇園エリア"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/67a64dcf660aed8e47.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16093",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16093-1.jpg"
-  },
-  {
-    "title": "きょうとでんとうこうげいたいけんかい 第34回京都伝統工芸体験会【WAKASA&CO.】",
-    "start_date": "2026-12-29",
-    "end_date": "2027-01-04",
-    "area": "京都",
-    "venue": "WAKASA&CO. KYOTO　京都四条店2階　わかさの舞台",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/375aeba48ae4d63b23.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16075",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16075-1.jpg"
-  },
-  {
-    "title": "「絶滅危惧茶」を味わい、自分の手でハンドクリームを仕立てる。シェフドボーテ京都、五感を研ぎ澄ます特別ワークショップを開催【CHEF de BEAUTÉ kyoto（シェフドボーテ京都）】",
-    "start_date": "2026-12-29",
-    "end_date": "2027-01-04",
-    "area": "京都",
-    "venue": "CHEF de BEAUTÉ kyoto（シェフドボーテ京都）",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/9ad45104b2c5eb8b0f.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16069",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16069-1.png"
-  },
-  {
     "title": "ちょこっと手作り教室－金継ぎ事始め―陶片で帯留めづくり【きものステーション・京都】",
     "start_date": "2026-12-29",
     "end_date": "2027-01-04",
@@ -3634,11 +3395,11 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16048-1.jpg"
   },
   {
-    "title": "松栄堂×無鄰菴　いいセンス！インセンスの時間。 -京都の日本庭園で香の世界に親しむ-(1月)【無鄰菴】",
+    "title": "ふゆのあったかすいぞくかん【きょうとすいぞくかん】 冬のあったかすいぞくかん【京都水族館】",
     "start_date": "2026-12-29",
     "end_date": "2027-01-04",
     "area": "京都",
-    "venue": "無鄰菴",
+    "venue": "京都水族館",
     "category": "tourism",
     "score": 99,
     "tags": [
@@ -3646,16 +3407,39 @@
       "フェス",
       "京都",
       "寺社",
-      "無鄰菴"
+      "京都水族"
     ],
     "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/c98e07091c9f4696aa.jpg",
+    "image_url": "images/1f6dc535881897f514.jpg",
     "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16041",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16045",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16041-1.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16045-1.jpg"
+  },
+  {
+    "title": "がいどとあるくふゆのたび～てつがくのみちととくべつこうかい　こううんじ・れいかんじ～ ガイドと歩く冬の旅～哲学の道と特別公開 光雲寺・霊鑑寺～",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-04",
+    "area": "京都",
+    "venue": "【集合場所】京都市営地下鉄「蹴上」駅　改札口横",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/c2e00341c26d49e1fb.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16043",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16043-1.jpg"
   },
   {
     "title": "がいどとあるくふゆのたび～ふたつのほんがんじのれきしをたどる～ ガイドと歩く冬の旅～二つの本願寺の歴史をたどる～",
@@ -3682,6 +3466,30 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16042-1.jpg"
   },
   {
+    "title": "新春の日本庭園で楽しむ お正月特別ガイドと特別茶菓子（2027）【無鄰菴】",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-04",
+    "area": "京都",
+    "venue": "無鄰菴",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "無鄰菴"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/54722cd58a022724c9.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16039",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16039-1.jpg"
+  },
+  {
     "title": "＜終了しました＞ 京七宝で彩る、新年のしつらえ 〜干支『未』のミニ額〜【wayuplus+】【大丸京都店】",
     "start_date": "2026-12-29",
     "end_date": "2027-01-04",
@@ -3704,6 +3512,30 @@
       "tourism"
     ],
     "original_image_url": "https://ja.kyoto.travel/resource/event/16015-1.jpg"
+  },
+  {
+    "title": "＜終了しました＞ 手びねりとスタンプで楽しむ、陶芸家に学ぶお皿づくり【廻窯舎】【大丸京都店】",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-04",
+    "area": "京都",
+    "venue": "大丸京都店6階〈ATELIER JAPAN DAIMARU KYOTO〉",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "百貨店",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/b620a1bd8a8484bcba.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16016",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16016-1.png"
   },
   {
     "title": "2026年～2027年 年末年始 営業時間のご案内",
@@ -3754,6 +3586,30 @@
     "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100014287/karaoke_stadium_B1_1206_page-0001.jpg"
   },
   {
+    "title": "2026年　京都市内除夜の鐘　主な一覧",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-01",
+    "area": "京都",
+    "venue": "日時",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "日時"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/370bba744f86f9fdc6.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=7062",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/7062-1.jpg"
+  },
+  {
     "title": "777本引き",
     "start_date": "2027-01-01",
     "end_date": "2027-01-01",
@@ -3778,9 +3634,32 @@
     "original_image_url": "https://amami.sevenpark.jp/app/31/img/event/3100014361/amami_777_27nensi_B1.jpg"
   },
   {
+    "title": "グルメ／マーケット／その他イベント一覧",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-04",
+    "area": "京都",
+    "venue": "京都",
+    "category": "food",
+    "score": 99,
+    "tags": [
+      "食・グルメ",
+      "フェス",
+      "京都",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/dacf3f40d323e6c16c.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/search.php?category_id=4",
+    "categories": [
+      "food"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_event.jpg"
+  },
+  {
     "title": "季節の行事",
     "start_date": "2027-01-01",
-    "end_date": "2027-01-15",
+    "end_date": "2027-02-15",
     "area": "京都",
     "venue": "京都",
     "category": "tourism",
@@ -3848,30 +3727,6 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16100-1.jpg"
   },
   {
-    "title": "新春の日本庭園で楽しむ お正月特別ガイドと特別茶菓子（2027）【無鄰菴】",
-    "start_date": "2027-01-01",
-    "end_date": "2027-01-03",
-    "area": "京都",
-    "venue": "無鄰菴",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "無鄰菴"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/41921c9b809b3e99af.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16039",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16039-1.jpg"
-  },
-  {
     "title": "たつみ演劇BOX【祇園呉服座】",
     "start_date": "2027-01-02",
     "end_date": "2027-01-30",
@@ -3896,30 +3751,6 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16022-1.jpg"
   },
   {
-    "title": "魯山人の宇宙 魂を刳る美がほしい【美術館「えき」KYOTO】",
-    "start_date": "2027-01-02",
-    "end_date": "2027-01-25",
-    "area": "京都",
-    "venue": "美術館「えき」KYOTO",
-    "category": "exhibition",
-    "score": 99,
-    "tags": [
-      "展示",
-      "美術",
-      "フェス",
-      "京都",
-      "美術館"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/9de501c8ed3ee5342b.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15981",
-    "categories": [
-      "exhibition"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15981-1.jpg"
-  },
-  {
     "title": "特別公開　和束谷の開拓者―原山古墳被葬者の実像―【京都国立博物館】",
     "start_date": "2027-01-02",
     "end_date": "2027-03-22",
@@ -3942,6 +3773,30 @@
       "exhibition"
     ],
     "original_image_url": "https://ja.kyoto.travel/resource/event/15980-1.jpg"
+  },
+  {
+    "title": "魯山人の宇宙 魂を刳る美がほしい【美術館「えき」KYOTO】",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-25",
+    "area": "京都",
+    "venue": "美術館「えき」KYOTO",
+    "category": "exhibition",
+    "score": 99,
+    "tags": [
+      "展示",
+      "美術",
+      "フェス",
+      "京都",
+      "美術館"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/9de501c8ed3ee5342b.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15981",
+    "categories": [
+      "exhibition"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15981-1.jpg"
   },
   {
     "title": "【ヤーレンズ】スペシャルお笑いライブ",
@@ -4369,6 +4224,30 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16183-1.png"
   },
   {
+    "title": "幻灯劇場 第13回公演  『ラッツィ・バッツィの耳を1000回殴る』【THEATRE E9 KYOTO】",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-24",
+    "area": "京都",
+    "venue": "THEATRE E9 KYOTO",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "ホール",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/52cb90fd04e6e0ef02.png",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16177",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16177-1.png"
+  },
+  {
     "title": "サイバーコネクトツー展（京都会場）【京都市勧業館みやこめっせ】",
     "start_date": "2027-01-23",
     "end_date": "2027-01-24",
@@ -4696,30 +4575,6 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16144-1.jpg"
   },
   {
-    "title": "よしかいせんせいこうえんかい　ていかはかけことばがすきらしい 吉海先生講演会「定家は掛詞が好きらしい」【嵯峨嵐山文華館】",
-    "start_date": "2027-03-17",
-    "end_date": "2027-07-11",
-    "area": "京都",
-    "venue": "嵯峨嵐山文華館",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "寺社",
-      "嵯峨嵐山文華"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/bf35b72895ea6b5441.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16142",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16142-1.jpg"
-  },
-  {
     "title": "よしかいせんせいこうえんかい　ひゃくにんいっしゅ　かるたのさまざま 吉海先生講演会「百人一首かるたの様々」【嵯峨嵐山文華館】",
     "start_date": "2027-03-17",
     "end_date": "2027-07-11",
@@ -4744,6 +4599,30 @@
     "original_image_url": "https://ja.kyoto.travel/resource/event/16143-1.jpg"
   },
   {
+    "title": "よしかいせんせいこうえんかい　ていかはかけことばがすきらしい 吉海先生講演会「定家は掛詞が好きらしい」【嵯峨嵐山文華館】",
+    "start_date": "2027-03-17",
+    "end_date": "2027-07-11",
+    "area": "京都",
+    "venue": "嵯峨嵐山文華館",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "嵯峨嵐山文華"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/bf35b72895ea6b5441.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16142",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16142-1.jpg"
+  },
+  {
     "title": "いちからわかる　たけひさゆめじ　さがあらしやまぶんかかん いちからわかる竹久夢二【嵯峨嵐山文華館】",
     "start_date": "2027-03-17",
     "end_date": "2027-07-11",
@@ -4766,6 +4645,30 @@
       "tourism"
     ],
     "original_image_url": "https://ja.kyoto.travel/resource/event/16141-1.jpg"
+  },
+  {
+    "title": "同志社大学邦楽部フェアウェルコンサート【同志社大学寒梅館ハーディーホール】",
+    "start_date": "2027-03-20",
+    "end_date": "2027-04-11",
+    "area": "京都",
+    "venue": "同志社大学寒梅館ハーディーホール",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "ホール",
+      "寺社"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/f25aec9c9d63579bc6.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16168",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16168-1.jpg"
   },
   {
     "title": "劇団四季  オリジナルミュージカル『ロボット・イン・ザ・ガーデン』【京都劇場】",
@@ -4883,28 +4786,6 @@
     "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_major_aoi.jpg"
   },
   {
-    "title": "季節の行事",
-    "start_date": "2027-06-01",
-    "end_date": "2027-07-31",
-    "area": "京都",
-    "venue": "京都",
-    "category": "tourism",
-    "score": 99,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都"
-    ],
-    "description": "京都では、古くから行われてきた、祭りや年中行事が受け継がれ、毎日のように、どこかで何かしらの行事が行われていると言ってもいいほど。そういったイベントからも季節の変化を感じることができる行事をご紹介します。",
-    "image_url": "images/60b2c17d2504db7f7f.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/season/june/",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_season-06.jpg"
-  },
-  {
     "title": "時代祭「有料観覧席」",
     "start_date": "2027-06-25",
     "end_date": "2027-07-01",
@@ -4924,6 +4805,28 @@
       "tourism"
     ],
     "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_major_jidai.jpg"
+  },
+  {
+    "title": "季節の行事",
+    "start_date": "2027-06-27",
+    "end_date": "2027-06-30",
+    "area": "京都",
+    "venue": "京都",
+    "category": "tourism",
+    "score": 99,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都"
+    ],
+    "description": "京都では、古くから行われてきた、祭りや年中行事が受け継がれ、毎日のように、どこかで何かしらの行事が行われていると言ってもいいほど。そういったイベントからも季節の変化を感じることができる行事をご紹介します。",
+    "image_url": "images/d073390c0a6ba14737.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/season/june/",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/img/ogp/ogp_season-06.jpg"
   },
   {
     "title": "どんな祭？",
@@ -5134,7 +5037,7 @@
       "商業施設",
       "公園"
     ],
-    "description": "サービス ニュース 催事開催はこちら セブンパークについて イベント協賛・広告出稿 環境への取り組み 安心安全への取り組み SDGs SDGs テナント出店を検討中の方はこちら 催事開催はこちら アクセス 平面 立体 トップ イベント 紀州梅香園 南高梅の梅干し販売 EVENT | イベント 掲載日：2026/12/1 ※画像をクリックすると拡大表示されます",
+    "description": "サービス ニュース 催事開催はこちら セブンパークについて イベント協賛・広告出稿 環境への取り組み 安心安全への取り組み SDGs SDGs テナント出店を検討中の方はこちら 催事開催はこちら アクセス 平面 立体 トップ イベント 紀州梅香園 南高梅の梅干し販売 EVENT | イベント 掲載日：2026/12/20 ※画像をクリックすると拡大表示されま",
     "image_url": "images/080444c9ca3e4d1346.jpg",
     "source": "セブンパーク天美",
     "source_url": "https://amami.sevenpark.jp/event/3100014253",
@@ -5492,49 +5395,6 @@
     "original_image_url": "https://www.lucua.jp/assets/thumbnails/thumb-1200xauto-6095-file.jpg"
   },
   {
-    "title": "christmas at yours Live2026 ~with Strings~",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "area": "大阪",
-    "venue": "大阪",
-    "category": "tourism",
-    "score": 90,
-    "tags": [
-      "イベント",
-      "大阪"
-    ],
-    "description": "2026.12.20(日) christmas at yours Live2026 ~with Strings~",
-    "image_url": "images/8dc7e435918983606e.jpg",
-    "source": "ATCトップ",
-    "source_url": "https://www.atc-co.com/event/christmas-at-yours-live2026/",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://www.atc-co.com/atcdir/wp-content/uploads/2026/11/IMG_1086-560x793.jpeg"
-  },
-  {
-    "title": "是方博邦 CHRISTMAS SPECIAL DAYS：1『是方博邦＋安藤正容 Guitar Duo』【Live Spot RAG】",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "京都",
-    "category": "tourism",
-    "score": 89,
-    "tags": [
-      "イベント",
-      "京都",
-      "ホール"
-    ],
-    "description": "アート／音楽／劇場 夜観光 2026年12月20日(日) 是方博邦 CHRISTMAS SPECIAL DAYS：1『是方博邦＋安藤正容 Guitar Duo』【Live Spot RAG】 #雨の日も楽しめる #夜観光 #音楽 #市内中心部 #祇園・清水寺",
-    "image_url": "images/4a1d6c2cfa039885bb.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15625",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/15625-1.jpg"
-  },
-  {
     "title": "北斎・広重づくし",
     "start_date": "2026-07-28",
     "end_date": "2027-01-24",
@@ -5694,30 +5554,6 @@
     "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/51/l/607251.jpg"
   },
   {
-    "title": "幻灯劇場 第13回公演  『ラッツィ・バッツィの耳を1000回殴る』【THEATRE E9 KYOTO】",
-    "start_date": "2027-01-22",
-    "end_date": "2027-01-24",
-    "area": "京都",
-    "venue": "THEATRE E9 KYOTO",
-    "category": "tourism",
-    "score": 79,
-    "tags": [
-      "イベント",
-      "フェス",
-      "京都",
-      "ホール",
-      "寺社"
-    ],
-    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
-    "image_url": "images/52cb90fd04e6e0ef02.png",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16177",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/16177-1.png"
-  },
-  {
     "title": "企画展「色彩の美-ソフトガラス-」",
     "start_date": "2026-10-10",
     "end_date": "2027-01-12",
@@ -5836,29 +5672,6 @@
     "original_image_url": "https://www.lucua.jp/assets/thumbnails/thumb-1200xauto-7000-file.jpg"
   },
   {
-    "title": "ルクア大阪の初売り福袋2027",
-    "start_date": "2027-01-02",
-    "end_date": "2027-01-24",
-    "area": "大阪",
-    "venue": "LUCUA osaka",
-    "category": "tourism",
-    "score": 74,
-    "tags": [
-      "イベント",
-      "大阪",
-      "商業施設",
-      "LUCUA osaka"
-    ],
-    "description": "今年も福袋の季節がやってきました！ルクア大阪では2027年の福袋を販売いたします。2027年1月2日(土)～販売スタート！※数に限りがありますので、品切れの場合はご了承ください。※一覧の記載情報については、変更となる場合がありますので予めご了承ください。最新の情報はスタッフまでお尋ねください。福袋販",
-    "image_url": "images/1b441392e58c242463.jpg",
-    "source": "LUCUA大阪",
-    "source_url": "https://www.lucua.jp/topics/topic-1776680_1.html",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://www.lucua.jp/assets/thumbnails/thumb-1200xauto-7435-file.jpg"
-  },
-  {
     "title": "2027年 初売りバーゲン、開催！",
     "start_date": "2027-01-02",
     "end_date": "2027-01-24",
@@ -5880,6 +5693,29 @@
       "tourism"
     ],
     "original_image_url": "https://www.lucua.jp/assets/thumbnails/thumb-1200xauto-7432-file.jpg"
+  },
+  {
+    "title": "ルクア大阪の初売り福袋2027",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-24",
+    "area": "大阪",
+    "venue": "LUCUA osaka",
+    "category": "tourism",
+    "score": 74,
+    "tags": [
+      "イベント",
+      "大阪",
+      "商業施設",
+      "LUCUA osaka"
+    ],
+    "description": "今年も福袋の季節がやってきました！ルクア大阪では2027年の福袋を販売いたします。2027年1月2日(土)～販売スタート！※数に限りがありますので、品切れの場合はご了承ください。※一覧の記載情報については、変更となる場合がありますので予めご了承ください。最新の情報はスタッフまでお尋ねください。福袋販",
+    "image_url": "images/1b441392e58c242463.jpg",
+    "source": "LUCUA大阪",
+    "source_url": "https://www.lucua.jp/topics/topic-1776680_1.html",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://www.lucua.jp/assets/thumbnails/thumb-1200xauto-7435-file.jpg"
   },
   {
     "title": "スクール はずし場　第二期",
@@ -6051,6 +5887,28 @@
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/dab045d5d99dbdb62ee008fcfc80e302-1-1024x634.jpg"
   },
   {
+    "title": "「絵で知る、もっと楽しむ京都」展",
+    "start_date": "2026-10-03",
+    "end_date": "2027-02-28",
+    "area": "京都",
+    "venue": "嵯峨嵐山文華館",
+    "category": "tourism",
+    "score": 71,
+    "tags": [
+      "イベント",
+      "京都",
+      "嵯峨嵐山文華"
+    ],
+    "description": "千年以上の歴史を誇り、訪れる人々を惹きつけてやまない観光都市・京都。今展では、その多彩な魅力を近世から近代にかけての日本画を通して紹介する。今日でも親しまれている京都の名所や行事、伝統文化を描いた作品のほか、芸舞妓や京野菜など、京都ならではの画題を扱った作品を展示。また、京都と言",
+    "image_url": "images/7808622ed95eea8706.jpg",
+    "source": "ウォーカープラス",
+    "source_url": "https://www.walkerplus.com/event/ar0726e611360/",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/60/l/611360.jpg"
+  },
+  {
     "title": "「KOBE UMIAKARI」神戸ハーバーランド地区内・メトロこうべ 2026年11月7日（土） ~2026年12月25日（金） 神戸ハーバーランド全体を舞台に、冬のイルミネーション「KOBE UMIAKARI」が開催さ",
     "start_date": "2026-11-07",
     "end_date": "2026-12-25",
@@ -6071,28 +5929,6 @@
       "tourism"
     ],
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/kobe-umiakari-01-724x1024.png"
-  },
-  {
-    "title": "小岩芽生木彫展「ねこ、土器ふんじゃった！？」",
-    "start_date": "2026-11-14",
-    "end_date": "2026-12-20",
-    "area": "兵庫",
-    "venue": "見野の郷交流館",
-    "category": "tourism",
-    "score": 71,
-    "tags": [
-      "イベント",
-      "兵庫",
-      "見野の郷交流"
-    ],
-    "description": "姫路市四郷町にある見野古墳群から猫の可能性が高い足跡がついた珍しい土器が発掘された。その土器から構想を経て、木彫作家の小岩芽生さんが特別に制作した木彫品やユニークでかわいらしい動物たちの作品を展示する。",
-    "image_url": "images/3c1464503d91209805.jpg",
-    "source": "ウォーカープラス",
-    "source_url": "https://www.walkerplus.com/event/ar0728e620591/",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/91/l/620591.jpg"
   },
   {
     "title": "「神戸 TOTTEI ABCクリスマスマーケット2026 supported by ホームメイト」TOTTEI PARK 2026年12月4日（金） ~2026年12月25日（金） TOTTEI PARKで、「神戸 TO",
@@ -6137,28 +5973,6 @@
       "food"
     ],
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/umie-xmasmarket2026-1-1024x801.jpg"
-  },
-  {
-    "title": "「ツクルヒトタチ博in神戸KIITO2026」 2026年12月19日（土） ~2026年12月20日（日） デザイン・クリエイティブセンター神戸（KIITO）にて、全国のクリエイターが作品を直接販売するアート＆クラフト",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-20",
-    "area": "兵庫",
-    "venue": "兵庫",
-    "category": "tourism",
-    "score": 71,
-    "tags": [
-      "イベント",
-      "兵庫",
-      "神戸"
-    ],
-    "description": "開催中 「ツクルヒトタチ博in神戸KIITO2026」 2026年12月19日（土） ~2026年12月20日（日） デザイン・クリエイティブセンター神戸（KIITO）にて、全国のクリエイターが作品を直接販売するアート＆クラフトイベント「ツクルヒトタチ博in神戸KIITO2026」が2日間にわたり開催されます。 シリーズ最大規模となる今回",
-    "image_url": "images/fef53d909842559ac6.png",
-    "source": "Feel KOBE",
-    "source_url": "https://www.feel-kobe.jp/event/39077/",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/tsukuruhitotachihaku-1-725x1024.png"
   },
   {
     "title": "寂光院ほっこりおかぼちゃ焚き",
@@ -6248,27 +6062,6 @@
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/hotelplazakobe-very-berry_01-1024x683.jpg"
   },
   {
-    "title": "お煤（すす）払い【東本願寺】",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "area": "京都",
-    "venue": "京都",
-    "category": "tourism",
-    "score": 63,
-    "tags": [
-      "イベント",
-      "京都"
-    ],
-    "description": "伝統行事 2026年12月20日(日) お煤（すす）払い【東本願寺】 #伝統文化・伝統産業 #京都駅周辺",
-    "image_url": "images/f17d6c871f21e8a0f7.jpg",
-    "source": "京都観光Navi",
-    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=5141",
-    "categories": [
-      "tourism"
-    ],
-    "original_image_url": "https://ja.kyoto.travel/resource/event/5141-1.jpg"
-  },
-  {
     "title": "終（しま）い弘法【東寺】",
     "start_date": "2026-12-21",
     "end_date": "2026-12-21",
@@ -6356,27 +6149,25 @@
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/sugata-wo-keshita-senpai-wo-oe-01-1024x683.png"
   },
   {
-    "title": "「神戸港ウィークエンド花火」メリケンパーク 2027年2月13日（土） ~2027年2月13日（土） 神戸ウォーターフロントエリアの賑わいづくりとして年間を通じて実施している花火イベントは、 毎月第１・第３土曜日を基本に",
-    "start_date": "2027-02-13",
-    "end_date": "2027-02-13",
-    "area": "兵庫",
-    "venue": "兵庫",
+    "title": "松栄堂×無鄰菴 いいセンス！インセンスの時間。 -京都の日本庭園で香の世界に親しむ-(12月)【無鄰菴】",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "area": "京都",
+    "venue": "京都",
     "category": "tourism",
     "score": 61,
     "tags": [
       "イベント",
-      "兵庫",
-      "神戸",
-      "公園"
+      "京都"
     ],
-    "description": "約５分間の花火を打ち上げています。 メリケンパーク沖で打ち上がる花火は色鮮やかで、神戸の夜を彩ります。ぜひ、メリケンパークで迫力ある花火をお楽しみください！ エリア： 景観、体験 アート メリケンパーク・ハーバーランド・ニューシーポート",
-    "image_url": "images/96954b881ad95d92f4.jpg",
-    "source": "Feel KOBE",
-    "source_url": "https://www.feel-kobe.jp/event/36488/",
+    "description": "まち歩き／ツアー／体験 2026年12月24日(木) 松栄堂×無鄰菴 いいセンス！インセンスの時間。 -京都の日本庭園で香の世界に親しむ-(12月)【無鄰菴】 #親子で楽しむ #事前予約 #伝統文化・伝統産業 #哲学の道・岡崎",
+    "image_url": "images/fdd8a547ca0aaca28c.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16197",
     "categories": [
       "tourism"
     ],
-    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/weekend10.jpg"
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16197-1.jpg"
   },
   {
     "title": "「Curators in Panic 2～横尾忠則展 学芸員危機２髪？」横尾忠則現代美術館 2026年9月19日（土） ~2026年12月27日（日） 本展は、2021年に開催した展覧会「Curators in Pani",
@@ -6451,6 +6242,53 @@
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/7f4e97c26868aa9d81606688c5297435.png"
   },
   {
+    "title": "＜終了しました＞ クリスマス・ギターコンサート「シューベルト│冬の旅」全曲ギター独奏【青山音楽記念館　バロックザール】",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-22",
+    "area": "京都",
+    "venue": "青山音楽記念館　バロックザール",
+    "category": "tourism",
+    "score": 59,
+    "tags": [
+      "イベント",
+      "フェス",
+      "京都",
+      "寺社",
+      "青山音楽記念館 バロックザール"
+    ],
+    "description": "京都の祭りや季節の行事、アートイベント、体験・ツアー、寺院の特別公開まで。今知りたい、旬の観光情報を発信しています。",
+    "image_url": "images/070f78b37fd9ece652.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=16080",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/16080-1.jpg"
+  },
+  {
+    "title": "「科学館 冬の企画展 昭和×平成 あの頃の未来展」バンドー神戸青少年科学館 2026年12月19日（土） ~2027年1月24日（日） バンドー神戸青少年科学館では、冬の企画展「昭和×平成 あの頃の未来展～発明とくらしを",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-24",
+    "area": "兵庫",
+    "venue": "兵庫",
+    "category": "exhibition",
+    "score": 59,
+    "tags": [
+      "展示",
+      "特別展",
+      "兵庫",
+      "神戸"
+    ],
+    "description": "開催中 「科学館 冬の企画展 昭和×平成 あの頃の未来展」バンドー神戸青少年科学館 2026年12月19日（土） ~2027年1月24日（日） バンドー神戸青少年科学館では、冬の企画展「昭和×平成 あの頃の未来展～発明とくらしをめぐる時間旅行～」が開催されます。 会場には、昭和の街並みや平成の子ども部屋を再現した空間が登場。懐かしい家電や",
+    "image_url": "images/a97186e96c6d8bfb67.jpg",
+    "source": "Feel KOBE",
+    "source_url": "https://www.feel-kobe.jp/event/39462/",
+    "categories": [
+      "exhibition"
+    ],
+    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/160209b97d90c8a32175242e79c01fbe.jpg"
+  },
+  {
     "title": "こつま南瓜まつり",
     "start_date": "2026-12-22",
     "end_date": "2026-12-22",
@@ -6517,5 +6355,158 @@
       "tourism"
     ],
     "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/sakanaction-goodnight-planetarium-01-1024x725.jpg"
+  },
+  {
+    "title": "「【1日1室限定】豚まん気分になれる！老祥記111周年記念コンセプトルーム」ホテル北野プラザ六甲荘 2026年11月1日（日） ~2027年2月28日（日） 神戸・南京町で長く愛されている豚饅頭の老舗「老祥記」の創業11",
+    "start_date": "2026-11-01",
+    "end_date": "2027-02-28",
+    "area": "兵庫",
+    "venue": "兵庫",
+    "category": "tourism",
+    "score": 53,
+    "tags": [
+      "イベント",
+      "兵庫",
+      "神戸"
+    ],
+    "description": "開催中 「【1日1室限定】豚まん気分になれる！老祥記111周年記念コンセプトルーム」ホテル北野プラザ六甲荘 2026年11月1日（日） ~2027年2月28日（日） 神戸・南京町で長く愛されている豚饅頭の老舗「老祥記」の創業111周年を記念して、神戸・北野のホテル北野プラザ六甲荘に、1日1室限定のコンセプトルームが登場します。 テーマは「",
+    "image_url": "images/dce7f017e75a5fdccf.jpg",
+    "source": "Feel KOBE",
+    "source_url": "https://www.feel-kobe.jp/event/38667/",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/rokkoso-roshoki-concept-room-01-1024x768.jpg"
+  },
+  {
+    "title": "「神戸三田プレミアム・アウトレット ウィンターイルミネーション」 2026年11月6日（金） ~2027年2月24日（水） 神戸三田プレミアム・アウトレットで、「Snowy Ribbon Story」をテーマにしたクリス",
+    "start_date": "2026-11-06",
+    "end_date": "2027-02-24",
+    "area": "兵庫",
+    "venue": "兵庫",
+    "category": "tourism",
+    "score": 53,
+    "tags": [
+      "イベント",
+      "兵庫",
+      "神戸"
+    ],
+    "description": "開催中 「神戸三田プレミアム・アウトレット ウィンターイルミネーション」 2026年11月6日（金） ~2027年2月24日（水） 神戸三田プレミアム・アウトレットで、「Snowy Ribbon Story」をテーマにしたクリスマスイルミネーションが実施されます。 クリスマスプレゼントを彩るリボンをモチーフに、訪れる人々の想いやつながりを",
+    "image_url": "images/81574ce8b421a97b6b.jpg",
+    "source": "Feel KOBE",
+    "source_url": "https://www.feel-kobe.jp/event/38773/",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/kobe-sanda-premium-outlets-winter-illumination-01-881x1024.jpg"
+  },
+  {
+    "title": "PICK UP おすすめイベント",
+    "start_date": "2026-11-07",
+    "end_date": "2026-12-28",
+    "area": "兵庫",
+    "venue": "兵庫",
+    "category": "tourism",
+    "score": 53,
+    "tags": [
+      "イベント",
+      "兵庫"
+    ],
+    "description": "開催中 「神戸クリスマスマーケット2026-古城のクリスマス-」神戸布引ハーブ園／ロープウェイ 2026年11月7日（土） ~2026年12月28日（月） 神戸布引ハーブ園／ロープウェイで、「神戸クリスマスマーケット2026-古城のクリスマス-」が開催されます。 今年のテーマは「ボタニカルクリスマス」。ヒノキの葉や木の実などの自然素材を使",
+    "image_url": "images/9dcc4d7d27d6127138.jpg",
+    "source": "Feel KOBE",
+    "source_url": "https://www.feel-kobe.jp/event/38459/",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/kobe-christmas-market-2026-01-1024x683.jpg"
+  },
+  {
+    "title": "「神戸クリスマスマーケット2026-古城のクリスマス-」神戸布引ハーブ園／ロープウェイ 2026年11月7日（土） ~2026年12月28日（月） 神戸布引ハーブ園／ロープウェイで、「神戸クリスマスマーケット2026-古",
+    "start_date": "2026-11-07",
+    "end_date": "2026-12-28",
+    "area": "兵庫",
+    "venue": "兵庫",
+    "category": "tourism",
+    "score": 53,
+    "tags": [
+      "イベント",
+      "兵庫",
+      "神戸"
+    ],
+    "description": "開催中 「神戸クリスマスマーケット2026-古城のクリスマス-」神戸布引ハーブ園／ロープウェイ 2026年11月7日（土） ~2026年12月28日（月） 神戸布引ハーブ園／ロープウェイで、「神戸クリスマスマーケット2026-古城のクリスマス-」が開催されます。 今年のテーマは「ボタニカルクリスマス」。ヒノキの葉や木の実などの自然素材を使",
+    "image_url": "images/6ca660f3a169578258.jpg",
+    "source": "Feel KOBE",
+    "source_url": "https://www.feel-kobe.jp/event/38459/",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/kobe-christmas-market-2026-01-1024x683.jpg"
+  },
+  {
+    "title": "「本物のトナカイと出会える！ 王国のMerry Christmas」神戸どうぶつ王国 2026年11月20日（金） ~2026年12月25日（金） 神戸どうぶつ王国では、クリスマスシーズンに合わせた特別イベント「本物のト",
+    "start_date": "2026-11-20",
+    "end_date": "2026-12-25",
+    "area": "兵庫",
+    "venue": "兵庫",
+    "category": "tourism",
+    "score": 53,
+    "tags": [
+      "イベント",
+      "兵庫",
+      "神戸"
+    ],
+    "description": "開催中 「本物のトナカイと出会える！ 王国のMerry Christmas」神戸どうぶつ王国 2026年11月20日（金） ~2026年12月25日（金） 神戸どうぶつ王国では、クリスマスシーズンに合わせた特別イベント「本物のトナカイと出会える！王国のMerry Christmas」が開催されます。 期間中は、クリスマス装飾が施された園内",
+    "image_url": "images/580a4381385a6fa5db.jpg",
+    "source": "Feel KOBE",
+    "source_url": "https://www.feel-kobe.jp/event/39456/",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/ee2614e6c8f69082512b4060b2427022.jpg"
+  },
+  {
+    "title": "我逢人 Language Exchange｜京都で日本語・英語の国際交流【Cafe Neighbors（カフェネイバーズ）】",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-27",
+    "area": "京都",
+    "venue": "Cafe Neighbors（カフェネイバーズ）／京都市中京区壬生坊城町47-5",
+    "category": "tourism",
+    "score": 53,
+    "tags": [
+      "イベント",
+      "京都",
+      "カフェ"
+    ],
+    "description": "京都のカフェで、日本語と英語を交えながら交流するイベントです。「我逢人」の思いを込め、人との出会いから新しい視点やつながりが生まれる時間をつくります。英語・日本語を学んでいる方、京都に暮らす外国人の方、旅行中の方も歓迎。語学力を競う場ではなく、顔を見て友達のように話し、互いの文化や日常を知る場です。",
+    "image_url": "images/cd66df5880186b914e.jpg",
+    "source": "京都観光Navi",
+    "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15967",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://ja.kyoto.travel/resource/event/15967-1.jpg"
+  },
+  {
+    "title": "「六甲さん、デビュー！」六甲山スノーパーク 2026年12月5日（土） ~2027年3月7日（日） 六甲山スノーパークの2026-2027シーズンは、「六甲さん、デビュー！」がテーマ。ゆるやかな斜面のゲレンデは、ファミリ",
+    "start_date": "2026-12-05",
+    "end_date": "2027-03-07",
+    "area": "兵庫",
+    "venue": "兵庫",
+    "category": "tourism",
+    "score": 53,
+    "tags": [
+      "イベント",
+      "兵庫",
+      "公園"
+    ],
+    "description": "開催中 「六甲さん、デビュー！」六甲山スノーパーク 2026年12月5日（土） ~2027年3月7日（日） 六甲山スノーパークの2026-2027シーズンは、「六甲さん、デビュー！」がテーマ。ゆるやかな斜面のゲレンデは、ファミリーやスキー・スノーボードが初めての方にも人気です。 雪あそび専用の「スノーランド」はスキーゲレンデと分かれていて",
+    "image_url": "images/488d12e4839e82773a.jpg",
+    "source": "Feel KOBE",
+    "source_url": "https://www.feel-kobe.jp/event/39257/",
+    "categories": [
+      "tourism"
+    ],
+    "original_image_url": "https://www.feel-kobe.jp/wp-content/uploads/rokkosan-snowpark_2026-1024x497.jpg"
   }
 ]
