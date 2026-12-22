@@ -33,31 +33,33 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f111c82cb90>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f9fc4280b60>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
     ]
   },
   "ATCトップ": {
-    "list_links": 4,
+    "list_links": 0,
     "sitemap_links": 0,
-    "candidates": 4,
-    "parsed": 6,
-    "errors": 0,
+    "candidates": 0,
+    "parsed": 0,
+    "errors": 1,
     "notes": [
-      "dedicated: 2",
-      "listing fallback: 4"
+      "list: HTTPSConnectionPool(host='www.atc-co.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.atc-co.com', port=443) at 0x7f9fc42822d0>, 'Connection to www.atc-co.com timed out. (connect timeout=30)'))"
     ]
   },
   "ATC": {
     "list_links": 0,
-    "sitemap_links": 180,
-    "candidates": 180,
+    "sitemap_links": 0,
+    "candidates": 0,
     "parsed": 0,
-    "errors": 0,
+    "errors": 1,
     "notes": [
-      "sitemap https://www.atc-co.com/sitemap-index.xml: HTTPError"
+      "list: HTTPSConnectionPool(host='www.atc-co.com', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.atc-co.com', port=443) at 0x7f9fc3628110>, 'Connection to www.atc-co.com timed out. (connect timeout=30)'))",
+      "sitemap https://www.atc-co.com/sitemap.xml: ConnectTimeout",
+      "sitemap https://www.atc-co.com/sitemap_index.xml: ConnectTimeout",
+      "sitemap https://www.atc-co.com/sitemap-index.xml: ConnectTimeout"
     ]
   },
   "グランフロント大阪": {
@@ -87,10 +89,10 @@
     ]
   },
   "LUCUA大阪": {
-    "list_links": 12,
-    "sitemap_links": 71,
-    "candidates": 71,
-    "parsed": 84,
+    "list_links": 13,
+    "sitemap_links": 72,
+    "candidates": 72,
+    "parsed": 85,
     "errors": 0,
     "notes": [
       "sitemap https://www.lucua.jp/sitemap-index.xml: HTTPError"
@@ -139,14 +141,16 @@
     ]
   },
   "大阪オートメッセ": {
-    "list_links": 6,
+    "list_links": 0,
     "sitemap_links": 0,
-    "candidates": 6,
+    "candidates": 0,
     "parsed": 0,
-    "errors": 0,
+    "errors": 1,
     "notes": [
-      "sitemap https://www.automesse.jp/sitemap_index.xml: HTTPError",
-      "sitemap https://www.automesse.jp/sitemap-index.xml: HTTPError"
+      "list: HTTPSConnectionPool(host='www.automesse.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.automesse.jp', port=443) at 0x7f9fc4281e50>, 'Connection to www.automesse.jp timed out. (connect timeout=30)'))",
+      "sitemap https://www.automesse.jp/sitemap.xml: ConnectTimeout",
+      "sitemap https://www.automesse.jp/sitemap_index.xml: ConnectTimeout",
+      "sitemap https://www.automesse.jp/sitemap-index.xml: ConnectTimeout"
     ]
   },
   "JR西日本": {
@@ -182,7 +186,7 @@
     "notes": []
   },
   "南海電鉄": {
-    "list_links": 56,
+    "list_links": 55,
     "sitemap_links": 180,
     "candidates": 180,
     "parsed": 1,
@@ -196,18 +200,18 @@
     "list_links": 1,
     "sitemap_links": 0,
     "candidates": 1,
-    "parsed": 27,
+    "parsed": 31,
     "errors": 0,
     "notes": [
-      "dedicated: 27",
-      "listing fallback: 27"
+      "dedicated: 31",
+      "listing fallback: 31"
     ]
   },
   "Feel KOBE": {
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 122,
+    "parsed": 127,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -215,13 +219,13 @@
     ]
   },
   "京都観光Navi": {
-    "list_links": 33,
+    "list_links": 32,
     "sitemap_links": 180,
     "candidates": 180,
     "parsed": 208,
-    "errors": 0,
+    "errors": 2,
     "notes": [
-      "listing fallback: 44"
+      "listing fallback: 42"
     ]
   },
   "Peatix": {
@@ -234,6 +238,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-21T09:37:05.874617+09:00"
+    "generated_at": "2026-12-22T11:59:54.836203+09:00"
   }
 }
