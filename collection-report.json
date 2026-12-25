@@ -33,21 +33,21 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f53e4945460>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f784f0d9a00>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
     ]
   },
   "ATCトップ": {
-    "list_links": 8,
+    "list_links": 7,
     "sitemap_links": 0,
-    "candidates": 8,
-    "parsed": 15,
+    "candidates": 7,
+    "parsed": 12,
     "errors": 0,
     "notes": [
-      "dedicated: 5",
-      "listing fallback: 10"
+      "dedicated: 4",
+      "listing fallback: 8"
     ]
   },
   "ATC": {
@@ -88,7 +88,7 @@
   },
   "LUCUA大阪": {
     "list_links": 13,
-    "sitemap_links": 71,
+    "sitemap_links": 72,
     "candidates": 72,
     "parsed": 85,
     "errors": 0,
@@ -122,9 +122,9 @@
     "parsed": 0,
     "errors": 0,
     "notes": [
-      "sitemap https://abenoharukas.d-kintetsu.co.jp/sitemap.xml: ReadTimeout",
-      "sitemap https://abenoharukas.d-kintetsu.co.jp/sitemap_index.xml: ReadTimeout",
-      "sitemap https://abenoharukas.d-kintetsu.co.jp/sitemap-index.xml: ReadTimeout"
+      "sitemap https://abenoharukas.d-kintetsu.co.jp/sitemap.xml: HTTPError",
+      "sitemap https://abenoharukas.d-kintetsu.co.jp/sitemap_index.xml: HTTPError",
+      "sitemap https://abenoharukas.d-kintetsu.co.jp/sitemap-index.xml: HTTPError"
     ]
   },
   "アニメイト大阪日本橋": {
@@ -139,9 +139,9 @@
     ]
   },
   "大阪オートメッセ": {
-    "list_links": 7,
+    "list_links": 5,
     "sitemap_links": 0,
-    "candidates": 7,
+    "candidates": 5,
     "parsed": 0,
     "errors": 0,
     "notes": [
@@ -182,10 +182,10 @@
     "notes": []
   },
   "南海電鉄": {
-    "list_links": 57,
+    "list_links": 56,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 2,
+    "parsed": 4,
     "errors": 0,
     "notes": [
       "sitemap https://www.nankai.co.jp/sitemap_index.xml: HTTPError",
@@ -196,18 +196,18 @@
     "list_links": 1,
     "sitemap_links": 0,
     "candidates": 1,
-    "parsed": 30,
+    "parsed": 28,
     "errors": 0,
     "notes": [
-      "dedicated: 30",
-      "listing fallback: 30"
+      "dedicated: 28",
+      "listing fallback: 28"
     ]
   },
   "Feel KOBE": {
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 128,
+    "parsed": 123,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -218,10 +218,10 @@
     "list_links": 31,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 206,
-    "errors": 1,
+    "parsed": 211,
+    "errors": 0,
     "notes": [
-      "listing fallback: 42"
+      "listing fallback: 46"
     ]
   },
   "Peatix": {
@@ -230,13 +230,10 @@
     "candidates": 0,
     "parsed": 0,
     "errors": 0,
-    "notes": [
-      "sitemap https://peatix.com/sitemap_index.xml: HTTPError",
-      "sitemap https://peatix.com/sitemap-index.xml: HTTPError"
-    ]
+    "notes": []
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-24T10:41:55.977635+09:00"
+    "generated_at": "2026-12-25T10:30:09.734900+09:00"
   }
 }
