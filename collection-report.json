@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f3db496e900>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f5db1c84110>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -74,20 +74,20 @@
     ]
   },
   "なんばパークス": {
-    "list_links": 10,
+    "list_links": 8,
     "sitemap_links": 0,
-    "candidates": 10,
-    "parsed": 19,
+    "candidates": 8,
+    "parsed": 16,
     "errors": 0,
     "notes": [
-      "listing fallback: 10",
+      "listing fallback: 8",
       "sitemap https://nambaparks.com/sitemap.xml: HTTPError",
       "sitemap https://nambaparks.com/sitemap_index.xml: HTTPError",
       "sitemap https://nambaparks.com/sitemap-index.xml: HTTPError"
     ]
   },
   "LUCUA大阪": {
-    "list_links": 12,
+    "list_links": 11,
     "sitemap_links": 72,
     "candidates": 72,
     "parsed": 85,
@@ -204,10 +204,10 @@
     ]
   },
   "Feel KOBE": {
-    "list_links": 32,
+    "list_links": 33,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 125,
+    "parsed": 124,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -215,13 +215,13 @@
     ]
   },
   "京都観光Navi": {
-    "list_links": 32,
+    "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 198,
+    "parsed": 193,
     "errors": 0,
     "notes": [
-      "listing fallback: 38"
+      "listing fallback: 36"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-27T09:53:56.194021+09:00"
+    "generated_at": "2026-12-28T10:14:25.651794+09:00"
   }
 }
