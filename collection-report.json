@@ -33,21 +33,21 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f5db1c84110>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7fbea3a12ff0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
     ]
   },
   "ATCトップ": {
-    "list_links": 10,
+    "list_links": 11,
     "sitemap_links": 0,
-    "candidates": 10,
-    "parsed": 27,
+    "candidates": 11,
+    "parsed": 30,
     "errors": 0,
     "notes": [
-      "dedicated: 9",
-      "listing fallback: 18"
+      "dedicated: 10",
+      "listing fallback: 20"
     ]
   },
   "ATC": {
@@ -109,7 +109,7 @@
     "sitemap_links": 104,
     "candidates": 104,
     "parsed": 0,
-    "errors": 15,
+    "errors": 14,
     "notes": [
       "sitemap https://www.daimaru.co.jp/sitemap_index.xml: HTTPError",
       "sitemap https://www.daimaru.co.jp/sitemap-index.xml: HTTPError"
@@ -196,18 +196,18 @@
     "list_links": 1,
     "sitemap_links": 0,
     "candidates": 1,
-    "parsed": 24,
+    "parsed": 22,
     "errors": 0,
     "notes": [
-      "dedicated: 24",
-      "listing fallback: 24"
+      "dedicated: 22",
+      "listing fallback: 22"
     ]
   },
   "Feel KOBE": {
-    "list_links": 33,
+    "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 124,
+    "parsed": 127,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -218,10 +218,10 @@
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 193,
+    "parsed": 194,
     "errors": 0,
     "notes": [
-      "listing fallback: 36"
+      "listing fallback: 34"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-28T10:14:25.651794+09:00"
+    "generated_at": "2026-12-29T12:53:49.529987+09:00"
   }
 }
