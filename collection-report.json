@@ -33,7 +33,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7fafa7b07ce0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7fac20cca480>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -61,26 +61,26 @@
     ]
   },
   "グランフロント大阪": {
-    "list_links": 12,
+    "list_links": 9,
     "sitemap_links": 0,
-    "candidates": 12,
-    "parsed": 24,
+    "candidates": 9,
+    "parsed": 18,
     "errors": 0,
     "notes": [
-      "listing fallback: 12",
+      "listing fallback: 9",
       "sitemap https://www.grandfront-osaka.jp/sitemap.xml: HTTPError",
       "sitemap https://www.grandfront-osaka.jp/sitemap_index.xml: HTTPError",
       "sitemap https://www.grandfront-osaka.jp/sitemap-index.xml: HTTPError"
     ]
   },
   "なんばパークス": {
-    "list_links": 8,
+    "list_links": 6,
     "sitemap_links": 0,
-    "candidates": 8,
-    "parsed": 16,
+    "candidates": 6,
+    "parsed": 12,
     "errors": 0,
     "notes": [
-      "listing fallback: 8",
+      "listing fallback: 6",
       "sitemap https://nambaparks.com/sitemap.xml: HTTPError",
       "sitemap https://nambaparks.com/sitemap_index.xml: HTTPError",
       "sitemap https://nambaparks.com/sitemap-index.xml: HTTPError"
@@ -88,8 +88,8 @@
   },
   "LUCUA大阪": {
     "list_links": 11,
-    "sitemap_links": 73,
-    "candidates": 73,
+    "sitemap_links": 72,
+    "candidates": 72,
     "parsed": 85,
     "errors": 0,
     "notes": [
@@ -196,18 +196,18 @@
     "list_links": 1,
     "sitemap_links": 0,
     "candidates": 1,
-    "parsed": 24,
+    "parsed": 20,
     "errors": 0,
     "notes": [
-      "dedicated: 24",
-      "listing fallback: 24"
+      "dedicated: 20",
+      "listing fallback: 20"
     ]
   },
   "Feel KOBE": {
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 124,
+    "parsed": 127,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -218,10 +218,10 @@
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 190,
+    "parsed": 188,
     "errors": 0,
     "notes": [
-      "listing fallback: 28"
+      "listing fallback: 30"
     ]
   },
   "Peatix": {
@@ -234,6 +234,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-30T11:04:45.438669+09:00"
+    "generated_at": "2026-12-31T10:52:41.473606+09:00"
   }
 }
