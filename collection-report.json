@@ -7,23 +7,19 @@
     "errors": 0,
     "notes": [
       "pattern0 diagnostics: {\"RACE\": 0, \"RALLY\": 0, \"GYMKHANA\": 0, \"開催場所\": 0, \"格式\": 4, \"2026年\": 0}",
-      "PDF fallback discovered: 6",
-      "PDF レース: rows=92, kept=0",
-      "PDF ラリー: rows=70, kept=0",
+      "PDF fallback discovered: 2",
       "PDF ジムカーナ: rows=0, kept=0",
-      "PDF サーキットトライアル: rows=0, kept=0",
       "PDF ダートトライアル: rows=0, kept=0",
-      "PDF カート: rows=32, kept=0",
-      "PDF fallback total rows=194, parsed=0",
-      "semantic parser v4 + PDF fallback / calendar: https://motorsports.jaf.or.jp/calendar?competitionDiscipline=all&heldDateFrom=202612&heldDateTo=all&feature=all"
+      "PDF fallback total rows=0, parsed=0",
+      "semantic parser v4 + PDF fallback / calendar: https://motorsports.jaf.or.jp/calendar?competitionDiscipline=all&heldDateFrom=202701&heldDateTo=all&feature=all"
     ]
   },
   "大阪観光局": {
     "list_links": 0,
     "sitemap_links": 2,
     "candidates": 2,
-    "parsed": 1,
-    "errors": 1,
+    "parsed": 0,
+    "errors": 2,
     "notes": []
   },
   "インテックス大阪": {
@@ -33,7 +29,7 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7fac20cca480>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f74aeb44170>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
@@ -61,13 +57,13 @@
     ]
   },
   "グランフロント大阪": {
-    "list_links": 9,
+    "list_links": 8,
     "sitemap_links": 0,
-    "candidates": 9,
-    "parsed": 18,
+    "candidates": 8,
+    "parsed": 16,
     "errors": 0,
     "notes": [
-      "listing fallback: 9",
+      "listing fallback: 8",
       "sitemap https://www.grandfront-osaka.jp/sitemap.xml: HTTPError",
       "sitemap https://www.grandfront-osaka.jp/sitemap_index.xml: HTTPError",
       "sitemap https://www.grandfront-osaka.jp/sitemap-index.xml: HTTPError"
@@ -185,7 +181,7 @@
     "list_links": 56,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 4,
+    "parsed": 5,
     "errors": 0,
     "notes": [
       "sitemap https://www.nankai.co.jp/sitemap_index.xml: HTTPError",
@@ -207,7 +203,7 @@
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 127,
+    "parsed": 143,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -215,13 +211,13 @@
     ]
   },
   "京都観光Navi": {
-    "list_links": 30,
+    "list_links": 27,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 188,
+    "parsed": 215,
     "errors": 0,
     "notes": [
-      "listing fallback: 30"
+      "listing fallback: 41"
     ]
   },
   "Peatix": {
@@ -234,6 +230,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2026-12-31T10:52:41.473606+09:00"
+    "generated_at": "2027-01-01T11:05:33.965736+09:00"
   }
 }
