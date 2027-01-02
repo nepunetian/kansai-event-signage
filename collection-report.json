@@ -29,16 +29,16 @@
     "parsed": 0,
     "errors": 1,
     "notes": [
-      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f74aeb44170>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
+      "list: HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7fed1ae5f1a0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=30)'))",
       "sitemap https://www.intex-osaka.com/sitemap.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap_index.xml: ConnectTimeout",
       "sitemap https://www.intex-osaka.com/sitemap-index.xml: ConnectTimeout"
     ]
   },
   "ATCトップ": {
-    "list_links": 11,
+    "list_links": 12,
     "sitemap_links": 0,
-    "candidates": 11,
+    "candidates": 12,
     "parsed": 30,
     "errors": 0,
     "notes": [
@@ -70,13 +70,13 @@
     ]
   },
   "なんばパークス": {
-    "list_links": 6,
+    "list_links": 7,
     "sitemap_links": 0,
-    "candidates": 6,
-    "parsed": 12,
+    "candidates": 7,
+    "parsed": 14,
     "errors": 0,
     "notes": [
-      "listing fallback: 6",
+      "listing fallback: 7",
       "sitemap https://nambaparks.com/sitemap.xml: HTTPError",
       "sitemap https://nambaparks.com/sitemap_index.xml: HTTPError",
       "sitemap https://nambaparks.com/sitemap-index.xml: HTTPError"
@@ -192,18 +192,18 @@
     "list_links": 1,
     "sitemap_links": 0,
     "candidates": 1,
-    "parsed": 20,
+    "parsed": 17,
     "errors": 0,
     "notes": [
-      "dedicated: 20",
-      "listing fallback: 20"
+      "dedicated: 17",
+      "listing fallback: 17"
     ]
   },
   "Feel KOBE": {
     "list_links": 30,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 143,
+    "parsed": 145,
     "errors": 0,
     "notes": [
       "listing fallback: 34",
@@ -211,13 +211,13 @@
     ]
   },
   "京都観光Navi": {
-    "list_links": 27,
+    "list_links": 28,
     "sitemap_links": 180,
     "candidates": 180,
-    "parsed": 215,
-    "errors": 0,
+    "parsed": 212,
+    "errors": 1,
     "notes": [
-      "listing fallback: 41"
+      "listing fallback: 39"
     ]
   },
   "Peatix": {
@@ -230,6 +230,6 @@
   },
   "TOTAL": {
     "final_events": 280,
-    "generated_at": "2027-01-01T11:05:33.965736+09:00"
+    "generated_at": "2027-01-02T11:11:56.316771+09:00"
   }
 }
